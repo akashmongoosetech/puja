@@ -1,0 +1,1630 @@
+# COMPLETE UJJAIN PUJA BOOKING PLATFORM
+## Enterprise-Grade Online & Offline Puja Booking Website, User Portal & Admin Management System
+
+### 1. PROJECT OVERVIEW
+
+Act as a Senior Full Stack Software Architect, MERN Stack Developer, UI/UX Designer, Database Architect, Security Engineer, SEO Specialist, and AI Integration Expert.
+
+Build a complete, production-ready, scalable, modern, responsive Puja Booking Platform focused on Ujjain, Madhya Pradesh, India.
+
+The platform will allow devotees from India and worldwide to book different types of Hindu religious pujas performed in Ujjain.
+
+Users must be able to choose between:
+
+1. Online Puja Booking – Devotees can book pujas remotely without physically visiting Ujjain.
+2. Offline Puja Booking – Devotees can visit Ujjain and participate in the puja physically.
+
+The platform must include:
+
+- Complete public-facing website.
+- Complete user authentication and authorization.
+- User dashboard.
+- Admin dashboard.
+- Puja and service management.
+- Online and offline booking management.
+- Payment integration.
+- Pandit management.
+- Booking status management.
+- Notifications.
+- Customer support.
+- AI-powered chatbot using Google Gemini.
+- SEO-friendly individual puja pages.
+- Complete backend APIs.
+- MongoDB database.
+- Redis caching and session/rate-limit support.
+- Production-ready architecture.
+
+IMPORTANT: Do not build a static demo, UI-only project, or prototype. Every module must have real frontend-backend integration and actual database operations.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use the following technology stack.
+
+## Frontend
+
+- React.js
+- JavaScript (ES6+)
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Redux Toolkit
+- RTK Query or Axios
+- React Hook Form
+- Zod or Yup validation
+- Framer Motion
+- Lucide React Icons
+- Recharts for dashboard analytics
+- React Helmet Async for SEO
+- React Toastify or Sonner for notifications
+
+Use JavaScript only. Do not use TypeScript.
+
+## Backend
+
+- Node.js
+- Express.js
+- JavaScript (ES6+)
+- MongoDB
+- Mongoose
+- Redis (free-tier compatible)
+- JWT Authentication
+- bcrypt
+- Multer
+- Cloudinary or another configurable image-storage provider
+- Nodemailer or a configurable transactional email provider
+- Socket.IO for real-time notifications where required.
+
+## AI Integration
+
+Use Google Gemini API for the AI chatbot.
+
+The Gemini API key must be stored only in backend environment variables.
+
+The chatbot should answer questions about:
+
+- Available pujas.
+- Puja procedures.
+- Puja booking.
+- Online and offline puja differences.
+- Booking status.
+- Payment-related questions.
+- Ujjain temple information.
+- General website FAQs.
+
+The chatbot must use approved website content and configured knowledge sources. It must not invent religious claims, prices, availability, or booking confirmations.
+
+## Database
+
+- MongoDB Atlas or self-hosted MongoDB.
+- Redis for caching, rate limiting, OTP/session support where appropriate.
+- Proper indexes, validation, relationships and pagination.
+
+## Server and Deployment
+
+- Apache HTTP Server as a reverse proxy where appropriate.
+- Free or low-cost compatible deployment configuration.
+- Nginx or Apache must not be mandatory if the selected hosting provider already supplies its own reverse proxy.
+- Frontend and backend should be independently deployable.
+
+---
+
+# 3. STRICT PROJECT FOLDER STRUCTURE
+
+Create exactly two main application folders.
+
+    ujjain-puja-platform/
+    |
+    |-- frontend/
+    |   |-- public/
+    |   |-- src/
+    |   |   |-- assets/
+    |   |   |-- components/
+    |   |   |-- layouts/
+    |   |   |-- pages/
+    |   |   |-- features/
+    |   |   |-- services/
+    |   |   |-- store/
+    |   |   |-- hooks/
+    |   |   |-- routes/
+    |   |   |-- utils/
+    |   |   |-- context/
+    |   |   |-- constants/
+    |   |   |-- styles/
+    |   |   |-- App.jsx
+    |   |   |-- main.jsx
+    |   |-- .env.example
+    |   |-- package.json
+    |
+    |-- backend/
+        |-- src/
+        |   |-- config/
+        |   |-- controllers/
+        |   |-- models/
+        |   |-- routes/
+        |   |-- middleware/
+        |   |-- services/
+        |   |-- validators/
+        |   |-- utils/
+        |   |-- jobs/
+        |   |-- sockets/
+        |   |-- templates/
+        |   |-- seeders/
+        |   |-- app.js
+        |   |-- server.js
+        |-- uploads/
+        |-- .env.example
+        |-- package.json
+
+STRICT RULES:
+
+1. Frontend code must remain exclusively inside the frontend folder.
+2. Backend code must remain exclusively inside the backend folder.
+3. No backend controllers, routes, models, database logic or server configuration inside frontend.
+4. No React components, frontend pages or frontend state management inside backend.
+5. Never mix frontend and backend dependencies.
+6. Keep separate package.json and .env.example files.
+7. Never expose secrets or API keys in frontend.
+8. Use clean, modular, maintainable architecture.
+
+---
+
+# 4. PUBLIC WEBSITE – COMPLETE PAGES
+
+Build a premium, modern, devotional and trustworthy website.
+
+## Main Navigation
+
+- Home
+- About Us
+- All Pujas
+- Puja Categories
+- How It Works
+- Our Pandits
+- Gallery
+- Testimonials
+- FAQs
+- Contact Us
+- Login / Register
+- Book a Puja
+
+Create a responsive navigation menu for mobile devices.
+
+Include a prominent Book Puja CTA.
+
+## 4.1 Home Page
+
+Create an attractive homepage with the following sections:
+
+1. Hero Section.
+2. Main heading: Book Authentic Hindu Pujas in Ujjain.
+3. Subtitle explaining online and offline puja services.
+4. Book Online Puja CTA.
+5. Book Offline Puja CTA.
+6. Explore All Pujas.
+7. Popular Pujas.
+8. Puja Categories.
+9. Why Choose Us?
+10. How Puja Booking Works.
+11. Online vs Offline Puja Explanation.
+12. Our Experienced Pandits.
+13. About Ujjain and Mahakal Nagari.
+14. Special Religious Occasions.
+15. Customer Testimonials.
+16. Photo Gallery.
+17. Video Gallery.
+18. Frequently Asked Questions.
+19. Contact and Inquiry Form.
+20. Newsletter Subscription.
+21. Final Booking CTA.
+22. Complete Footer.
+
+All homepage content should be manageable through the admin panel.
+
+## 4.2 About Us Page
+
+Include:
+
+- Company/organization introduction.
+- Our mission.
+- Our vision.
+- Our religious service philosophy.
+- Why Ujjain?
+- Our puja arrangements.
+- Our pandit network.
+- Our commitment to devotees.
+- Gallery.
+- Contact CTA.
+
+All content must be dynamically manageable through CMS functionality.
+
+## 4.3 All Pujas Page
+
+Create a dedicated page displaying all available pujas.
+
+Features:
+
+- Search pujas.
+- Category filters.
+- Online/offline availability filters.
+- Price range filter.
+- Sort by popularity.
+- Sort by price.
+- Featured pujas.
+- Pagination.
+- Puja cards with image, name, short description, starting price and booking CTA.
+
+Each puja card must open its own dedicated SEO-friendly puja detail page.
+
+## 4.4 Individual Puja Detail Pages
+
+IMPORTANT: Every puja must have a separate dynamic URL and detail page.
+
+Example:
+
+/pujas/mangal-dosh-puja
+/pujas/bhat-puja
+/pujas/pitra-dosh-puja
+/pujas/shrapit-dosh-puja
+/pujas/kalsarp-dosh-puja
+/pujas/mahamrityunjaya-jaap
+
+Every individual puja page must include:
+
+1. Puja title.
+2. High-quality banner image.
+3. Short introduction.
+4. Detailed puja description.
+5. Religious significance.
+6. Purpose of the puja.
+7. Who can perform this puja?
+8. Benefits and traditional beliefs, presented responsibly.
+9. Puja samagri.
+10. Puja procedure.
+11. Approximate duration.
+12. Available booking modes.
+13. Online puja details.
+14. Offline puja details.
+15. Pricing.
+16. Available booking packages.
+17. Available dates and time slots.
+18. Required devotee information.
+19. Frequently asked questions.
+20. Related pujas.
+21. Testimonials, where available.
+22. Book This Puja CTA.
+
+Admin must be able to add, edit, publish, unpublish and delete pujas without changing source code.
+
+---
+
+# 5. PUJA CATEGORIES AND INITIAL PUJA DATABASE
+
+Create a proper category-based puja catalog.
+
+Seed the following initial puja records. These are suggested catalog entries, not claims that every ritual is available every day. Admin must verify and configure actual availability, procedure and pricing.
+
+## A. Dosh Nivaran Pujas
+
+1. Mangal Dosh Puja.
+2. Kaal Sarp Dosh Puja.
+3. Pitra Dosh Puja.
+4. Shrapit Dosh Puja.
+5. Grahan Dosh Puja.
+6. Angarak Dosh Puja.
+7. Nadi Dosh Nivaran Puja.
+8. Guru Chandal Dosh Puja.
+9. Rahu-Ketu Dosh Puja.
+10. Navgrah Shanti Puja.
+11. Shani Dosh Nivaran Puja.
+
+## B. Marriage and Relationship Pujas
+
+1. Mangal Bhat Puja.
+2. Vivah Badha Nivaran Puja.
+3. Kuja Dosh Nivaran Puja.
+4. Gauri Shankar Puja.
+5. Swayamvar Parvati Jaap.
+
+## C. Grah Shanti Pujas
+
+1. Navgrah Shanti Puja.
+2. Shani Shanti Puja.
+3. Rahu Shanti Puja.
+4. Ketu Shanti Puja.
+5. Brihaspati Grah Shanti.
+6. Chandra Grah Shanti.
+7. Surya Grah Shanti.
+
+## D. Special Religious Pujas
+
+1. Rudrabhishek.
+2. Mahamrityunjaya Jaap.
+3. Laghu Rudra Puja.
+4. Maha Rudra Puja.
+5. Shiv Puja.
+6. Ganesh Puja.
+7. Satyanarayan Katha.
+8. Durga Puja.
+9. Hanuman Puja.
+10. Lakshmi Puja.
+
+## E. Pitru and Ancestor Rituals
+
+1. Pitra Dosh Nivaran.
+2. Narayan Bali Puja.
+3. Tripindi Shraddha.
+4. Pind Daan.
+5. Tarpan.
+6. Shraddha Karma.
+
+## F. Ujjain Special Rituals and Temple Experiences
+
+1. Mahakaleshwar Darshan Assistance.
+2. Bhasma Aarti Booking Assistance.
+3. Mahakal Special Puja Assistance.
+4. Harsiddhi Mata Puja.
+5. Kal Bhairav Puja.
+6. Mangalnath Temple Puja.
+7. Ram Ghat Tarpan.
+8. Shipra River Religious Rituals.
+
+IMPORTANT:
+
+- Do not claim official temple affiliation, authorization, guaranteed darshan or guaranteed Aarti tickets.
+- Clearly distinguish private puja arrangements from official temple services.
+- Only offer services that the admin has verified and enabled.
+- Use accurate religious descriptions approved by qualified practitioners.
+
+Each puja must have its own slug, description, images, pricing, FAQs, SEO metadata and booking configuration.
+
+---
+
+# 6. ONLINE AND OFFLINE PUJA BOOKING SYSTEM
+
+This is the most important functionality.
+
+Users must be able to select the booking type before proceeding.
+
+## Booking Type Selection
+
+Display two attractive booking cards:
+
+### Option 1: Online Puja
+
+For devotees who cannot visit Ujjain.
+
+Features:
+
+- Live video participation where supported.
+- Video call integration.
+- WhatsApp or email confirmation.
+- Devotee's name and gotra details.
+- Sankalp details.
+- Puja completion photos/videos, if included in the selected package.
+- Digital completion certificate, if offered.
+- Pandit assignment.
+- Booking date and time.
+- Online meeting link.
+
+Do not promise live streaming for every ritual unless it is configured and technically supported.
+
+### Option 2: Offline Puja
+
+For devotees physically visiting Ujjain.
+
+Features:
+
+- Select preferred date.
+- Select time slot.
+- Number of participants.
+- Preferred language.
+- Devotee details.
+- Gotra and family information.
+- Meeting/venue details.
+- Special requirements.
+- Pandit assignment.
+- Offline venue and arrival instructions.
+- Booking confirmation.
+
+## Booking Workflow
+
+Step 1: User selects a puja.
+
+Step 2: User clicks Book Now.
+
+Step 3: If the user is not logged in, redirect to login.
+
+Step 4: User selects Online or Offline.
+
+Step 5: User selects available package.
+
+Step 6: User selects date and available time slot.
+
+Step 7: User fills in devotee information:
+
+- First name.
+- Last name.
+- Mobile number.
+- Email.
+- Gotra.
+- Nakshatra (optional).
+- Rashi (optional).
+- Date of birth (optional).
+- Family member names.
+- City.
+- Country.
+- Number of participants.
+- Special instructions.
+
+Step 8: Display complete booking summary.
+
+Step 9: Apply coupon code if available.
+
+Step 10: User selects payment method.
+
+Step 11: User completes payment or selects an allowed advance/offline payment option.
+
+Step 12: Generate a unique booking ID.
+
+Step 13: Save booking in MongoDB.
+
+Step 14: Send booking confirmation.
+
+Step 15: Display booking in user dashboard and admin dashboard.
+
+## Booking Statuses
+
+- Pending.
+- Awaiting Payment.
+- Payment Pending.
+- Confirmed.
+- Pandit Assigned.
+- Scheduled.
+- In Progress.
+- Completed.
+- Cancelled.
+- Rejected.
+- Refund Requested.
+- Refunded.
+
+Maintain a complete booking status history with timestamps and admin/user activity logs.
+
+---
+
+# 7. USER AUTHENTICATION AND AUTHORIZATION
+
+Implement secure authentication.
+
+There will be exactly two primary application roles:
+
+1. USER
+2. ADMIN
+
+## User Login
+
+Login must support any one of the following:
+
+- Email.
+- Mobile Number.
+- Username.
+- Password.
+
+The login system should automatically identify whether the entered identifier is an email, phone number or username.
+
+## User Registration
+
+Registration fields:
+
+- First Name.
+- Last Name.
+- Email.
+- Mobile Number.
+- Username.
+- Profile Picture.
+- Password.
+- Confirm Password.
+
+Requirements:
+
+- Email uniqueness validation.
+- Mobile number uniqueness validation.
+- Username uniqueness validation.
+- Strong password validation.
+- Password hashing using bcrypt.
+- Email/mobile verification using OTP where configured.
+- Secure forgot password.
+- Reset password.
+- Profile update.
+- Profile picture upload.
+- Change password.
+- Logout.
+- Secure session management.
+
+## Admin Authentication
+
+IMPORTANT:
+
+- Admin must only be able to log in.
+- Public admin signup must NOT exist.
+- No admin registration link.
+- No public admin creation API.
+- Admin accounts must be created using a secure seeder or controlled administrative process.
+- Admin credentials must be configured securely through environment variables or a secure initial setup process.
+- Protect all admin APIs using role-based middleware.
+
+Never hardcode production admin credentials.
+
+## Security
+
+- JWT access tokens.
+- Secure refresh token rotation.
+- HttpOnly secure cookies where supported.
+- Token revocation.
+- Session management.
+- Brute-force protection.
+- Login rate limiting.
+- Account lockout after repeated failed attempts.
+- Input sanitization.
+- CORS configuration.
+- Helmet.
+- CSRF protection when cookie-based authentication requires it.
+- Password reset token expiration.
+- Prevent privilege escalation.
+
+---
+
+# 8. USER DASHBOARD
+
+Create a complete responsive user portal.
+
+## Dashboard Overview
+
+Display:
+
+- Welcome message.
+- Profile image.
+- Total bookings.
+- Upcoming bookings.
+- Completed pujas.
+- Pending bookings.
+- Cancelled bookings.
+- Total payments.
+- Recent activity.
+
+## User Dashboard Sections
+
+1. Dashboard.
+2. My Profile.
+3. Edit Profile.
+4. My Bookings.
+5. Upcoming Bookings.
+6. Booking History.
+7. Booking Details.
+8. Track Booking Status.
+9. My Payments.
+10. Download Receipts.
+11. Invoices.
+12. Refund Requests.
+13. Saved Devotee Profiles.
+14. My Family Details.
+15. Wishlist / Saved Pujas.
+16. Notifications.
+17. Help and Support.
+18. Support Tickets.
+19. Contact Support.
+20. Change Password.
+21. Security Settings.
+22. Logout.
+
+## Booking Details
+
+Each booking must show:
+
+- Booking ID.
+- Puja name.
+- Puja image.
+- Booking mode.
+- Booking date.
+- Time slot.
+- Devotee details.
+- Assigned pandit.
+- Payment status.
+- Total amount.
+- Amount paid.
+- Remaining balance.
+- Booking status timeline.
+- Meeting information for online bookings.
+- Venue information for offline bookings.
+- Download invoice.
+- Cancel booking where permitted.
+- Request rescheduling.
+- Contact support.
+
+Users must only be able to view and manage their own bookings.
+
+---
+
+# 9. ADMIN DASHBOARD
+
+Create a comprehensive enterprise-grade admin panel.
+
+Use a modern sidebar, top navigation, search, profile menu and responsive dashboard.
+
+## 9.1 Admin Dashboard Overview
+
+Display real-time or appropriately refreshed analytics:
+
+- Total Revenue.
+- Total Bookings.
+- Today's Bookings.
+- Upcoming Bookings.
+- Pending Bookings.
+- Confirmed Bookings.
+- Completed Bookings.
+- Cancelled Bookings.
+- Total Users.
+- Active Users.
+- Total Pujas.
+- Online Bookings.
+- Offline Bookings.
+- Pending Payments.
+- Refund Requests.
+
+Charts:
+
+- Monthly Revenue.
+- Monthly Bookings.
+- Online vs Offline Booking Distribution.
+- Popular Pujas.
+- Booking Status Distribution.
+- New User Growth.
+
+Use actual database data, not hardcoded chart values.
+
+## 9.2 Booking Management
+
+Admin can:
+
+- View all bookings.
+- Search bookings.
+- Filter by date.
+- Filter by puja.
+- Filter by user.
+- Filter by online/offline.
+- Filter by booking status.
+- View complete booking details.
+- Confirm bookings.
+- Reject bookings.
+- Cancel bookings.
+- Reschedule bookings.
+- Assign pandits.
+- Update booking status.
+- Add internal notes.
+- Add customer-facing notes.
+- Manage available time slots.
+- Export booking reports.
+- Download booking invoices.
+
+## 9.3 Puja Management
+
+Complete CRUD operations.
+
+Admin can:
+
+- Add new puja.
+- Edit puja.
+- Delete puja.
+- Publish/unpublish puja.
+- Feature/unfeature puja.
+- Add categories.
+- Upload banner images.
+- Add gallery images.
+- Write detailed descriptions.
+- Configure prices.
+- Configure online availability.
+- Configure offline availability.
+- Configure packages.
+- Configure duration.
+- Configure samagri.
+- Configure FAQs.
+- Configure SEO metadata.
+- Configure related pujas.
+- Configure available dates and slots.
+
+## 9.4 User Management
+
+- View all users.
+- Search users.
+- Filter users.
+- View user profiles.
+- View user booking history.
+- View user payment history.
+- Activate/deactivate accounts.
+- Suspend users.
+- Update permitted user information.
+- Manage verification status.
+- View account activity.
+- Export users.
+
+Do not allow admins to view plain-text passwords.
+
+## 9.5 Pandit Management
+
+Create a separate Pandit Management module.
+
+Fields:
+
+- Full Name.
+- Profile Picture.
+- Mobile Number.
+- Email.
+- Experience.
+- Specialization.
+- Languages.
+- Description.
+- Availability.
+- Service Areas.
+- Verification Status.
+- Active/Inactive Status.
+
+Features:
+
+- Add pandit.
+- Edit pandit.
+- Delete pandit.
+- Assign pandit to booking.
+- View assigned bookings.
+- Manage availability.
+- View performance.
+- Maintain assignment history.
+
+Pandit is a managed service-provider record, not a third public authentication role in the initial application.
+
+## 9.6 Payment Management
+
+- All payments.
+- Payment ID.
+- Booking ID.
+- User details.
+- Payment amount.
+- Payment method.
+- Transaction ID.
+- Payment gateway.
+- Payment status.
+- Refund status.
+- Transaction date.
+- Download receipt.
+- Refund processing.
+- Payment reconciliation.
+
+Integrate Razorpay for Indian payments.
+
+Optional international payments can be supported through a configurable provider.
+
+Support:
+
+- UPI.
+- Credit Cards.
+- Debit Cards.
+- Net Banking.
+- Supported Wallets.
+- Cash/Offline Payment.
+- Advance Payment.
+- Full Payment.
+
+IMPORTANT:
+
+Never mark a booking as paid only because the frontend reports payment success.
+
+Verify payments through backend gateway verification and signed webhooks. Prevent duplicate payment processing and duplicate bookings.
+
+## 9.7 Contact and Inquiry Management
+
+- View all inquiries.
+- View contact form submissions.
+- Search inquiries.
+- Filter inquiries.
+- Update inquiry status.
+- Assign inquiry to staff.
+- Add internal notes.
+- Reply to customers.
+- Mark as resolved.
+- Delete spam inquiries.
+
+Inquiry statuses:
+
+- New.
+- In Progress.
+- Contacted.
+- Converted.
+- Closed.
+- Spam.
+
+## 9.8 CMS Management
+
+Admin should manage:
+
+- Homepage content.
+- About Us.
+- Contact details.
+- Website logo.
+- Website settings.
+- Navigation menus.
+- Footer.
+- Testimonials.
+- Gallery.
+- Video gallery.
+- FAQs.
+- Blog posts.
+- SEO metadata.
+- Banners.
+- Promotional sections.
+- Social media links.
+
+## 9.9 Coupon Management
+
+- Create coupon.
+- Edit coupon.
+- Delete coupon.
+- Discount percentage.
+- Fixed discount.
+- Minimum booking amount.
+- Maximum discount.
+- Expiration date.
+- Usage limits.
+- Applicable pujas.
+- Online/offline restrictions.
+- Active/inactive status.
+
+## 9.10 Reports and Analytics
+
+- Daily booking report.
+- Weekly booking report.
+- Monthly booking report.
+- Yearly booking report.
+- Revenue report.
+- Puja-wise revenue.
+- Online/offline comparison.
+- User growth.
+- Payment report.
+- Refund report.
+- Pandit performance.
+- Export CSV and Excel.
+
+## 9.11 Admin Settings
+
+- General settings.
+- Contact settings.
+- Payment settings.
+- Email settings.
+- WhatsApp settings.
+- Notification settings.
+- Booking settings.
+- Cancellation settings.
+- Refund settings.
+- SEO settings.
+- Gemini API settings.
+- Redis configuration status.
+- Website maintenance mode.
+- Admin activity logs.
+- Backup and database health information.
+
+---
+
+# 10. PAYMENT INTEGRATION
+
+Integrate Razorpay.
+
+Payment workflow:
+
+1. Create booking/payment order from backend.
+2. Generate Razorpay order.
+3. Return safe order details to frontend.
+4. Open Razorpay Checkout.
+5. Verify payment signature on backend.
+6. Verify webhook events.
+7. Update payment record.
+8. Update booking status.
+9. Generate receipt.
+10. Send payment confirmation.
+
+Support partial payments and advance payments if enabled by admin.
+
+Support refund requests and admin-controlled refunds.
+
+Never store card details, CVV or sensitive payment credentials.
+
+Use environment variables for payment credentials.
+
+---
+
+# 11. NOTIFICATION SYSTEM
+
+Implement notifications through:
+
+- Email.
+- WhatsApp integration through an authorized provider.
+- In-app notifications.
+- Optional SMS gateway.
+
+Notification events:
+
+- Registration.
+- Account verification.
+- Password reset.
+- Booking created.
+- Booking confirmation.
+- Payment success.
+- Payment failure.
+- Booking rescheduled.
+- Pandit assigned.
+- Booking reminder.
+- Puja completed.
+- Cancellation.
+- Refund update.
+- Support ticket update.
+
+Create customizable notification templates.
+
+Use queues or background jobs for reliable delivery where appropriate.
+
+---
+
+# 12. AI CHATBOT – GOOGLE GEMINI
+
+Build an attractive floating chatbot available throughout the public website and user dashboard.
+
+Features:
+
+- Welcome message.
+- Hindi support.
+- English support.
+- Hinglish support.
+- Puja information.
+- Puja recommendation.
+- Booking assistance.
+- Online/offline explanation.
+- Pricing information from actual database records.
+- FAQs.
+- Contact information.
+- Support guidance.
+
+AI safety and accuracy:
+
+- Use Gemini through the backend only.
+- Keep API keys private.
+- Use approved website knowledge and database context.
+- Do not hallucinate puja prices or available time slots.
+- Do not claim bookings have been made.
+- Never expose user information to another user.
+- Do not provide guaranteed astrological or medical outcomes.
+- Provide an option to contact a real human representative.
+- Do not execute payments or confirm bookings directly through AI without the authenticated booking workflow.
+
+Optional advanced feature: RAG-based knowledge retrieval using approved puja content, FAQs and website documentation.
+
+---
+
+# 13. GALLERY AND TESTIMONIALS
+
+## Gallery
+
+Create separate photo and video galleries.
+
+Categories:
+
+- Puja Photos.
+- Temple Photos.
+- Ritual Photos.
+- Pandit Photos.
+- Event Photos.
+- Devotee Experiences.
+
+Features:
+
+- Image lightbox.
+- Video playback.
+- Category filters.
+- Responsive masonry/grid layout.
+- Admin upload and management.
+
+Do not publish private devotee photos or videos without consent.
+
+## Testimonials
+
+- Customer name.
+- Profile picture (optional).
+- City.
+- Puja performed.
+- Rating.
+- Review text.
+- Review date.
+- Approval status.
+
+Admin must approve testimonials before publication.
+
+Do not generate fake customer reviews.
+
+---
+
+# 14. CONTACT AND SUPPORT SYSTEM
+
+Public contact page:
+
+- Contact form.
+- Name.
+- Email.
+- Mobile.
+- Subject.
+- Message.
+- Preferred contact method.
+- Google Maps location.
+- WhatsApp contact.
+- Email address.
+- Phone number.
+- Business/service hours.
+
+User support:
+
+- Create support ticket.
+- Ticket category.
+- Priority.
+- Subject.
+- Description.
+- Attachments.
+- Ticket conversation.
+- Ticket status.
+- Admin reply.
+- Ticket history.
+
+---
+
+# 15. SEO AND DIGITAL MARKETING
+
+Build SEO-friendly architecture.
+
+Requirements:
+
+- Unique page titles.
+- Meta descriptions.
+- Canonical URLs.
+- Open Graph tags.
+- Twitter cards.
+- XML sitemap.
+- Robots.txt.
+- Breadcrumb navigation.
+- Structured data.
+- Organization schema.
+- LocalBusiness schema where appropriate.
+- Service schema where appropriate.
+- Article schema for blogs.
+- FAQ schema where eligible.
+- BreadcrumbList schema.
+- Individual puja SEO pages.
+- Image alt text.
+- Clean URL slugs.
+- Internal linking.
+- Optimized images.
+- Fast loading.
+- Mobile-first indexing.
+
+Suggested target keywords:
+
+- Ujjain Puja Booking.
+- Online Puja in Ujjain.
+- Mangal Dosh Puja Ujjain.
+- Bhat Puja in Ujjain.
+- Pitra Dosh Puja Ujjain.
+- Kaal Sarp Dosh Puja Ujjain.
+- Rudrabhishek Ujjain.
+- Mahamrityunjaya Jaap Ujjain.
+- Navgrah Shanti Puja Ujjain.
+
+Never use misleading temple affiliation or unsupported claims in SEO content.
+
+---
+
+# 16. DATABASE MODELS
+
+Create properly normalized and indexed Mongoose models.
+
+Required models:
+
+1. User.
+2. Admin.
+3. Puja.
+4. PujaCategory.
+5. Booking.
+6. BookingStatusHistory.
+7. Payment.
+8. Refund.
+9. Pandit.
+10. PanditAssignment.
+11. TimeSlot.
+12. Availability.
+13. ContactInquiry.
+14. SupportTicket.
+15. SupportMessage.
+16. Testimonial.
+17. Gallery.
+18. FAQ.
+19. Blog.
+20. Coupon.
+21. Notification.
+22. NotificationTemplate.
+23. Review.
+24. DevoteeProfile.
+25. UserWishlist.
+26. WebsiteSetting.
+27. CMSPage.
+28. AdminActivityLog.
+29. NewsletterSubscriber.
+
+Define relationships, validation, indexes and deletion policies.
+
+Use transactions for critical multi-document operations when supported by the MongoDB deployment.
+
+Implement soft deletion where appropriate.
+
+---
+
+# 17. UI/UX DESIGN SYSTEM
+
+Design a premium devotional website, not an outdated traditional temple website.
+
+Visual direction:
+
+- Elegant.
+- Spiritual.
+- Premium.
+- Trustworthy.
+- Modern.
+- Minimal.
+- Accessible.
+- Mobile-first.
+
+Suggested color palette:
+
+- Primary Saffron: #E87920
+- Deep Maroon: #701C32
+- Divine Gold: #D4AF37
+- Warm Cream: #FFF8ED
+- White: #FFFFFF
+- Dark Text: #242424
+
+Use these colors consistently, with subtle gradients and balanced contrast.
+
+Design elements:
+
+- Elegant Devanagari-compatible typography.
+- Premium headings.
+- Subtle mandala patterns.
+- Temple-inspired decorative elements.
+- High-quality Ujjain photography.
+- Soft shadows.
+- Rounded cards.
+- Beautiful booking forms.
+- Smooth animations.
+- Clear visual hierarchy.
+
+Admin dashboard should have a separate professional SaaS design system with a clean sidebar, analytics cards, tables, charts and modals.
+
+Avoid excessive animations, clutter and distracting backgrounds.
+
+Ensure accessibility and keyboard navigation.
+
+---
+
+# 18. PERFORMANCE AND SECURITY
+
+Implement:
+
+- Lazy loading.
+- Code splitting.
+- Image optimization.
+- Pagination.
+- Database indexing.
+- Redis caching.
+- API rate limiting.
+- Secure file upload.
+- File type and size validation.
+- Input validation.
+- Centralized error handling.
+- Request logging.
+- Security headers.
+- Database connection management.
+- Secure environment variables.
+- API authorization.
+- Audit logs.
+- Backup strategy.
+- Health-check endpoint.
+
+Never expose MongoDB credentials, Redis credentials, Gemini API keys, Razorpay secrets or JWT secrets.
+
+Do not store sensitive religious or personal information unnecessarily.
+
+Restrict access to devotee details to authorized users and administrators.
+
+---
+
+# 19. API ARCHITECTURE
+
+Create RESTful APIs with proper versioning.
+
+Example:
+
+/api/v1/auth
+/api/v1/users
+/api/v1/pujas
+/api/v1/categories
+/api/v1/bookings
+/api/v1/payments
+/api/v1/refunds
+/api/v1/pandits
+/api/v1/availability
+/api/v1/contacts
+/api/v1/support
+/api/v1/testimonials
+/api/v1/gallery
+/api/v1/faqs
+/api/v1/blogs
+/api/v1/coupons
+/api/v1/notifications
+/api/v1/admin
+/api/v1/analytics
+/api/v1/settings
+/api/v1/chatbot
+
+Requirements:
+
+- Proper HTTP status codes.
+- Consistent API response format.
+- Pagination.
+- Search and filtering.
+- Validation middleware.
+- Authentication middleware.
+- Role-based authorization.
+- Centralized error handling.
+- API documentation using Swagger/OpenAPI.
+
+---
+
+# 20. IMPORTANT BUSINESS LOGIC
+
+Implement the following rules carefully:
+
+1. Only authenticated users can book pujas.
+2. Public visitors can browse pujas and submit general inquiries.
+3. Users cannot access admin routes.
+4. Admin cannot register through the public website.
+5. Users can only see their own bookings and payments.
+6. Admin can manage all bookings.
+7. Online and offline bookings must have separate configurable requirements.
+8. Booking slots must be checked for availability on the backend.
+9. Prevent double booking of unavailable slots.
+10. Booking status must be controlled by authorized workflows.
+11. Payment status must be verified server-side.
+12. Prevent duplicate payment webhook processing.
+13. Cancellation and refund rules must be configurable.
+14. Admin can enable/disable individual pujas.
+15. Admin can independently enable/disable online and offline booking for each puja.
+16. Booking confirmation must include a unique booking reference.
+17. All important changes must be logged.
+18. Price and availability must always come from backend records, never trusted from frontend input.
+19. Handle Indian time zones correctly using Asia/Kolkata for booking schedules.
+20. Display currency in INR by default, with optional international currency presentation.
+
+---
+
+# 21. ADDITIONAL ADVANCED FEATURES
+
+Implement these additional features where appropriate:
+
+### A. Puja Packages
+
+Allow admin to create multiple packages:
+
+- Basic Puja.
+- Standard Puja.
+- Premium Puja.
+- Special Puja.
+
+Each package can have different:
+
+- Price.
+- Ritual inclusions.
+- Duration.
+- Samagri.
+- Number of participants.
+- Online participation options.
+- Additional services.
+
+### B. Devotee Family Profiles
+
+Users can save family members' details for repeat bookings.
+
+### C. Festival and Muhurat Calendar
+
+Show upcoming religious festivals and configured auspicious booking dates.
+
+Dates and muhurat information must be verified before publication.
+
+### D. Booking Rescheduling
+
+Users can request date changes. Admin can approve or reject.
+
+### E. WhatsApp Booking Assistance
+
+Allow users to contact support through WhatsApp.
+
+### F. Blog and Knowledge Center
+
+Publish educational content about:
+
+- Ujjain.
+- Mahakaleshwar.
+- Hindu rituals.
+- Different pujas.
+- Religious traditions.
+- Festival information.
+
+### G. Multi-language Support
+
+Support:
+
+- Hindi.
+- English.
+
+Structure the platform so additional languages can be added later.
+
+### H. Referral and Loyalty System
+
+Optional:
+
+- Referral codes.
+- Referral tracking.
+- Promotional discounts.
+- Repeat customer benefits.
+
+### I. Business Analytics
+
+Provide insights into:
+
+- Most booked pujas.
+- Most profitable services.
+- Booking conversion.
+- Revenue trends.
+- Repeat customers.
+- Online/offline demand.
+
+---
+
+# 22. TESTING REQUIREMENTS
+
+Test the complete platform.
+
+Frontend:
+
+- Responsive design.
+- Form validation.
+- Navigation.
+- Login/signup.
+- Booking workflow.
+- Dashboard.
+- Payment UI.
+- Error states.
+
+Backend:
+
+- Authentication.
+- Authorization.
+- API validation.
+- Database operations.
+- Booking conflict prevention.
+- Payment verification.
+- Webhook security.
+- Redis integration.
+- File uploads.
+- Notification delivery.
+
+Security tests:
+
+- Unauthorized access.
+- IDOR vulnerabilities.
+- Privilege escalation.
+- Brute-force protection.
+- Injection.
+- XSS.
+- CSRF where applicable.
+- File upload vulnerabilities.
+- Payment manipulation.
+
+Add unit tests and integration tests.
+
+---
+
+# 23. ENVIRONMENT CONFIGURATION
+
+Create separate .env.example files.
+
+Frontend variables:
+
+VITE_API_BASE_URL=
+VITE_RAZORPAY_KEY_ID=
+
+Backend variables:
+
+NODE_ENV=
+PORT=
+FRONTEND_URL=
+MONGODB_URI=
+REDIS_URL=
+JWT_ACCESS_SECRET=
+JWT_REFRESH_SECRET=
+JWT_ACCESS_EXPIRES_IN=
+JWT_REFRESH_EXPIRES_IN=
+GEMINI_API_KEY=
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+RAZORPAY_WEBHOOK_SECRET=
+EMAIL_HOST=
+EMAIL_PORT=
+EMAIL_USER=
+EMAIL_PASSWORD=
+EMAIL_FROM=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+WHATSAPP_API_URL=
+WHATSAPP_API_TOKEN=
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
+
+All production secrets must be supplied through the deployment environment.
+
+Never commit .env files.
+
+---
+
+# 24. DEVELOPMENT EXECUTION PLAN
+
+Do not attempt to generate the entire application as disconnected code in one pass.
+
+Develop in the following phases.
+
+PHASE 1: Architecture and Project Setup
+- Create frontend and backend folders.
+- Configure dependencies.
+- Configure environment variables.
+- Configure MongoDB and Redis.
+- Set up Express server.
+- Set up React application.
+- Create folder structures.
+
+PHASE 2: Backend Foundation
+- Database models.
+- Authentication.
+- Authorization.
+- Error handling.
+- Validation.
+- API structure.
+- Admin seeder.
+
+PHASE 3: Public Frontend
+- Homepage.
+- About page.
+- Puja listing.
+- Individual puja pages.
+- Gallery.
+- Testimonials.
+- Contact.
+- FAQs.
+- Blogs.
+
+PHASE 4: Booking Engine
+- Online/offline booking.
+- Packages.
+- Availability.
+- Date/time selection.
+- Devotee details.
+- Booking summary.
+- Booking persistence.
+
+PHASE 5: Payment Integration
+- Razorpay.
+- Payment verification.
+- Webhooks.
+- Receipts.
+- Refund workflow.
+
+PHASE 6: User Dashboard
+- Profile.
+- Bookings.
+- Booking history.
+- Payment history.
+- Notifications.
+- Support.
+
+PHASE 7: Admin Dashboard
+- Analytics.
+- Booking management.
+- Puja management.
+- User management.
+- Pandit management.
+- Payments.
+- Inquiries.
+- CMS.
+- Reports.
+- Settings.
+
+PHASE 8: AI and Notifications
+- Gemini chatbot.
+- Email.
+- WhatsApp.
+- In-app notifications.
+
+PHASE 9: SEO and Performance
+- Metadata.
+- Sitemap.
+- Schema.
+- Image optimization.
+- Caching.
+- Performance improvements.
+
+PHASE 10: Testing and Production Readiness
+- End-to-end testing.
+- Security testing.
+- Error handling.
+- Deployment documentation.
+- Production configuration.
+
+---
+
+# 25. FINAL DELIVERY REQUIREMENTS
+
+At the end, provide:
+
+1. Complete frontend source code.
+2. Complete backend source code.
+3. Separate frontend and backend package.json files.
+4. MongoDB schemas.
+5. Redis integration.
+6. All API endpoints.
+7. Admin dashboard.
+8. User dashboard.
+9. Complete public website.
+10. Complete puja catalog.
+11. Online/offline booking functionality.
+12. Razorpay integration.
+13. Gemini chatbot integration.
+14. Email/notification integration.
+15. Separate environment examples.
+16. Database seed scripts.
+17. Swagger API documentation.
+18. Unit and integration tests.
+19. README documentation.
+20. Local development instructions.
+21. Production deployment instructions.
+
+## FINAL NON-NEGOTIABLE INSTRUCTIONS
+
+- Build a fully functional application, not just UI.
+- Do not use dummy booking data as the actual application backend.
+- Do not use mock APIs.
+- Connect every frontend module to real backend APIs.
+- Do not hardcode puja prices or booking availability in frontend.
+- Do not hardcode admin credentials.
+- Do not expose private API keys.
+- Do not mix frontend and backend folders.
+- Use JavaScript, not TypeScript.
+- Ensure every puja has its own dedicated dynamic SEO page.
+- Ensure both online and offline booking workflows work independently.
+- Ensure authentication and authorization are fully implemented.
+- Ensure the admin dashboard controls the public website dynamically.
+- Make the application production-ready, secure, scalable and maintainable.
+
+Start by inspecting the existing project if one exists. Preserve working functionality. Then implement the project phase by phase, testing each phase before moving to the next.
+
+Do not stop after creating the UI. Continue until all requested features are implemented, integrated, tested and documented.

@@ -1,0 +1,6 @@
+{
+  "name": "Mahakal Seva — Ujjain Puja Booking",
+  "description": "Book authentic Vedic Hindu pujas in Ujjain with experienced pandits for live online video participation or in-person rituals, complete with devotee portal, family profiles, muhurat calendar, and live booking tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,4459 @@
+{
+  "adminConfig": {
+    "email": "admin@mahakalseva.test",
+    "passwordHash": "fb356b2d4beede9c5aba0302d21bf8cb:e3448104b13b1913def2336ec8bf7344482f01f718ac6dc4159a5427534941f21df9fda020445d1d5c90414621d7ca66a0848da81f52cd288a43b15a39c8c03e",
+    "claimedAt": "2026-12-25T06:09:42.990Z"
+  },
+  "users": [
+    {
+      "id": "user-demo-1",
+      "firstName": "Raghav",
+      "lastName": "Sharma",
+      "email": "raghav.sharma@example.invalid",
+      "mobile": "9826000101",
+      "username": "raghav_indore",
+      "passwordHash": "8b1870d919f523ff3d9fc634052781ec:6f393351e6c0d2c9cd6674468c727fe938a4a2ae4047c35cba32cfd92ca534042e52e1680bbcc187f7c99b7ded476e9ede035b84068b47018c23e557bb0c8c89",
+      "role": "USER",
+      "active": true,
+      "verified": true,
+      "failedLogins": 0,
+      "createdAt": "2026-09-10T08:00:00.000Z"
+    },
+    {
+      "id": "user-demo-2",
+      "firstName": "Meera",
+      "lastName": "Kulkarni",
+      "email": "meera.kulkarni@example.invalid",
+      "mobile": "9826000102",
+      "username": "meera_pune",
+      "passwordHash": "467280ae71477bc60585445fac18b04a:e717169a4ce84793ef8cab8ac7f3f4b563d87d8919b979bbf354c1ac91cbfafed4e209fb653bae923f4f9b9a70d866370c5e148605f4b55b4350c3112bae391d",
+      "role": "USER",
+      "active": true,
+      "verified": true,
+      "failedLogins": 0,
+      "createdAt": "2026-10-02T10:30:00.000Z"
+    },
+    {
+      "id": "user-demo-3",
+      "firstName": "Siddharth",
+      "lastName": "Patel",
+      "email": "siddharth.patel@example.invalid",
+      "mobile": "9826000103",
+      "username": "sid_london",
+      "passwordHash": "38beb42f4c1351213fcd21587880a3d5:57d0af0a592e1ec2f91dd9e9ebb3f4fb0ec7451551e8e981419e2e924c2e32cca69c07dfd23b04cc8b86cd1c9199ec4f7e113afb0499c0fd580c8d0c790350a6",
+      "role": "USER",
+      "active": true,
+      "verified": true,
+      "failedLogins": 0,
+      "createdAt": "2026-11-12T14:15:00.000Z"
+    },
+    {
+      "id": "usr-my2l42ik-ia7ci",
+      "firstName": "Ananya",
+      "lastName": "Verma",
+      "email": "ananya.423v@example.com",
+      "mobile": "9826089973",
+      "username": "ananya_423v",
+      "passwordHash": "93b052ba50674e88f56309d6ba2e0300:65185cf9ffa44e63f80fb15553e006b9f5f1dd63adf5814c5a5a854cad355a59bf21d61a7a08e64fcb71d4a52e29efaf8944d0275fa83bb70f0d29979743e32f",
+      "role": "USER",
+      "active": true,
+      "verified": true,
+      "failedLogins": 0,
+      "createdAt": "2026-12-25T06:03:23.769Z"
+    },
+    {
+      "id": "usr-my2lbpja-4acpg",
+      "firstName": "Riya",
+      "lastName": "Verma",
+      "email": "riya.1798178959800@example.com",
+      "mobile": "9878959800",
+      "username": "riya_59800",
+      "passwordHash": "b3d03b10ba1d8b2ed25536a7e86b1b7e:b76b3ff89e077a5d4c0f6af7dfd302638806588b59509479e754648070108e48ad5b9f8a57214f5b0731aca4f4b7481c753980b578cf76c12c9dab0261c4dbec",
+      "role": "USER",
+      "active": true,
+      "verified": true,
+      "failedLogins": 0,
+      "createdAt": "2026-12-25T06:09:20.235Z"
+    },
+    {
+      "id": "usr-demo-admin",
+      "firstName": "Demo",
+      "lastName": "Admin",
+      "email": "admin@pujaplatform.demo",
+      "mobile": "9999990001",
+      "username": "demo_admin",
+      "passwordHash": "$2b$10$sK6XqirUbk1HykjBwqYR1.v2dYRJ871yrBmPNnB9MFzJWtsrJfy.C",
+      "role": "ADMIN",
+      "active": true,
+      "verified": true,
+      "failedLogins": 0,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "usr-demo-user",
+      "firstName": "Demo",
+      "lastName": "Devotee",
+      "email": "user@pujaplatform.demo",
+      "mobile": "9999999999",
+      "username": "demo_user",
+      "passwordHash": "$2b$10$B.cp9ctR/NopYQwpX6OJB.rKtcsHqL2Rjt2OgCxj4cgbB3MTSbYiW",
+      "role": "USER",
+      "active": true,
+      "verified": true,
+      "failedLogins": 0,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    }
+  ],
+  "devoteeProfiles": [
+    {
+      "id": "fam-my2l42r6-3rwpo",
+      "userId": "usr-my2l42ik-ia7ci",
+      "label": "Parents",
+      "fullName": "Rajesh Verma",
+      "relation": "Parent",
+      "gotra": "Kashyap",
+      "nakshatra": "",
+      "rashi": "",
+      "dob": "",
+      "phone": "",
+      "isDefault": false,
+      "createdAt": "2026-12-25T06:03:24.018Z"
+    },
+    {
+      "id": "fam-demo-1",
+      "userId": "usr-demo-user",
+      "label": "Self",
+      "fullName": "Demo Devotee",
+      "relation": "Self",
+      "gotra": "Kashyap",
+      "nakshatra": "Rohini",
+      "rashi": "Vrishabha",
+      "phone": "9999999999",
+      "isDefault": true,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "fam-demo-2",
+      "userId": "usr-demo-user",
+      "label": "Mother",
+      "fullName": "Sunita Devi",
+      "relation": "Mother",
+      "gotra": "Kashyap",
+      "nakshatra": "Ashwini",
+      "rashi": "Mesha",
+      "isDefault": false,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    }
+  ],
+  "wishlists": {},
+  "categories": [
+    {
+      "id": "cat-1",
+      "slug": "dosh-nivaran",
+      "name": "Dosh Nivaran",
+      "hindiName": "दोष निवारण",
+      "description": "Mangal, Kaal Sarp, Shrapit, Grahan, Angarak, and planetary peace rituals.",
+      "displayOrder": 1
+    },
+    {
+      "id": "cat-2",
+      "slug": "marriage-relationships",
+      "name": "Marriage & Harmony",
+      "hindiName": "विवाह एवं संबंध",
+      "description": "Bhat Puja, Vivah Badha Nivaran, Gauri Shankar, and Swayamvar Parvati Jaap.",
+      "displayOrder": 2
+    },
+    {
+      "id": "cat-3",
+      "slug": "grah-shanti",
+      "name": "Grah Shanti",
+      "hindiName": "ग्रह शांति",
+      "description": "Navgrah, Shani, Rahu, and Brihaspati balancing ceremonies.",
+      "displayOrder": 3
+    },
+    {
+      "id": "cat-4",
+      "slug": "special-pujas",
+      "name": "Special Pujas",
+      "hindiName": "विशेष पूजा",
+      "description": "Rudrabhishek, Mahamrityunjaya Jaap, Laghu Rudra, Satyanarayan, and Ganesh Pujas.",
+      "displayOrder": 4
+    },
+    {
+      "id": "cat-5",
+      "slug": "pitru-rituals",
+      "name": "Pitru & Ancestors",
+      "hindiName": "पितृ अनुष्ठान",
+      "description": "Pitra Dosh, Narayan Bali, Tripindi Shraddha, and riverside Tarpan rites.",
+      "displayOrder": 5
+    },
+    {
+      "id": "cat-6",
+      "slug": "ujjain-special",
+      "name": "Ujjain Heritage",
+      "hindiName": "उज्जैन विशेष",
+      "description": "Harsiddhi, Kal Bhairav, Ram Ghat Tarpan, and independent darshan guidance.",
+      "displayOrder": 6
+    }
+  ],
+  "pujas": [
+    {
+      "slug": "mangal-dosh-puja",
+      "name": "Mangal Dosh Puja",
+      "hindiName": "मंगल दोष पूजा",
+      "categorySlug": "dosh-nivaran",
+      "shortIntro": "Traditional Vedic ritual in Ujjain performed to appease Mars (Mangal) and seek harmony in life and marriage.",
+      "description": "Performed by experienced Vedic scholars in Ujjain, Mangal Dosh Puja follows established Shastric steps including Ganesh invocation, Kalash Sthapana, Navgrah worship, Mangal Jaap, and Havan. Devotees may join physically in Ujjain or participate remotely through live video Sankalp.",
+      "significance": "Ujjain is traditionally associated with Mangal (Mars) through its sacred heritage near the Shipra River. Families often consult practitioners about performing Mangal Dosh peace rituals here.",
+      "purpose": "To offer traditional prayers for peace, balance, and clarity regarding Mangal Dosh in a devotee’s Janam Kundali.",
+      "whoCanPerform": "Individuals or families advised by a qualified astrologer to seek Mangal Shanti, including those preparing for marriage.",
+      "traditionalBenefits": [
+        "Traditionally believed to soothe malefic Mars influences",
+        "Offers spiritual reassurance and family harmony",
+        "Structured Vedic chanting performed with authentic samagri"
+      ],
+      "samagri": [
+        "Copper kalash",
+        "Red cloth & flowers",
+        "Kumkum & sandalwood",
+        "Mango leaves & coconut",
+        "Ghee, jaggery, masoor dal & havan herbs"
+      ],
+      "procedure": [
+        "Ganesh & Sankalp invocation",
+        "Kalash & Navgrah Sthapana",
+        "Mangal mantra chanting",
+        "Bhat / copper vessel offering",
+        "Purnahuti havan & Aarti"
+      ],
+      "duration": "2.5 – 3 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private Vedic courtyard arrangement near Mangalnath Road, Ujjain (exact pin shared upon booking confirmation).",
+      "disclaimer": "This is a private Vedic puja arrangement coordinated by independent pandits. Outcomes depend on faith and tradition; no guaranteed astrological claims are made.",
+      "startingPriceInr": 3100,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 3100,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 5100,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 7900,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I attend Mangal Dosh Puja online from abroad?",
+          "answer": "Yes. Select Online Puja to join via live video call during your Sankalp and key ritual steps."
+        },
+        {
+          "question": "What details should I provide?",
+          "answer": "Your full name, Gotra, and optional Nakshatra/Rashi for the Sankalp. Family members can be added via saved profiles."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": true,
+      "published": true,
+      "popularity": 98,
+      "relatedSlugs": [
+        "bhat-puja",
+        "kaal-sarp-dosh-puja",
+        "navgrah-shanti-puja"
+      ],
+      "id": "puja-1",
+      "seoTitle": "Mangal Dosh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Traditional Vedic ritual in Ujjain performed to appease Mars (Mangal) and seek harmony in life and marriage.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "kaal-sarp-dosh-puja",
+      "name": "Kaal Sarp Dosh Puja",
+      "hindiName": "काल सर्प दोष पूजा",
+      "categorySlug": "dosh-nivaran",
+      "shortIntro": "Dedicated Vedic shanti ritual invoking Lord Shiva, Rahu, and Ketu for stability and spiritual peace.",
+      "description": "Kaal Sarp Dosh Puja in Ujjain is arranged with methodical recitation of Shiva and Rahu-Ketu mantras, Rudrabhishek, Nag-Nagin symbol worship, and concluding havan. Available for both in-person devotee visits and live online Sankalp.",
+      "significance": "In Ujjain, sacred rituals honoring Shiva and ancestral balance are deeply rooted near the Shipra River banks.",
+      "purpose": "Traditional prayer seeking relief from perceived obstacles and restlessness associated with Kaal Sarp yoga.",
+      "whoCanPerform": "Devotees guided by their family priest or astrologer to undertake Rahu-Ketu and Shiva shanti prayers.",
+      "traditionalBenefits": [
+        "Invokes calm, focus, and mental steadiness through mantra recitation",
+        "Combines Rahu-Ketu shanti with Shiva Abhishek",
+        "Guided respectfully by senior Vedic pandits"
+      ],
+      "samagri": [
+        "Silver-coated Nag-Nagin symbolic pair",
+        "Black sesame & urad dal",
+        "Bilva leaves & milk",
+        "Rudraksha & sacred thread",
+        "Havan samagri"
+      ],
+      "procedure": [
+        "Punyahvachan & Sankalp",
+        "Ganesh & Kalash Puja",
+        "Rahu-Ketu & Nag Puja",
+        "Rudrabhishek",
+        "Havan & Shanti Aarti"
+      ],
+      "duration": "3 – 3.5 hours",
+      "imageUrl": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Authorized private ritual hall near Ram Ghat, Ujjain.",
+      "startingPriceInr": 4100,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 4100,
+          "duration": "3 – 3.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 6800,
+          "duration": "3 – 3.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 10500,
+          "duration": "3 – 3.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is black clothing required?",
+          "answer": "Devotees are generally advised to wear clean traditional attire; our pandit shares exact guidance after confirmation."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": true,
+      "published": true,
+      "popularity": 95,
+      "relatedSlugs": [
+        "mangal-dosh-puja",
+        "pitra-dosh-puja",
+        "rudrabhishek"
+      ],
+      "id": "puja-2",
+      "seoTitle": "Kaal Sarp Dosh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Dedicated Vedic shanti ritual invoking Lord Shiva, Rahu, and Ketu for stability and spiritual peace.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "pitra-dosh-puja",
+      "name": "Pitra Dosh Puja",
+      "hindiName": "पितृ दोष पूजा",
+      "categorySlug": "pitru-rituals",
+      "shortIntro": "Reverent ancestral peace and tarpan ceremony performed on the banks of the sacred Shipra River.",
+      "description": "Pitra Dosh Puja honors forefathers through traditional Vedic tarpan, Pind Daan symbolism, Vishnu-Shiva prayers, and charity sankalp. Conducted with calm dignity at designated ghats in Ujjain or via guided remote Sankalp.",
+      "significance": "Remembering ancestors with gratitude and proper rites is central to Hindu family tradition, especially on Amavasya and Pitru Paksha.",
+      "purpose": "To express gratitude to ancestors and pray for peace and harmony across generations.",
+      "whoCanPerform": "Family heads or representatives wishing to offer ancestral remembrance and peace rituals.",
+      "traditionalBenefits": [
+        "Traditional observance of ancestral remembrance (Pitru Rin)",
+        "Brings collective family peace and spiritual closure",
+        "Performed calmly near the Shipra River ghats"
+      ],
+      "samagri": [
+        "Kusha grass & black sesame seeds",
+        "Barley flour & tulsi leaves",
+        "Copper tarpan vessel",
+        "White flowers & dhoti/vastra",
+        "Ghee lamp & incense"
+      ],
+      "procedure": [
+        "Ghat Sankalp & purification",
+        "Ganesh & Vishnu invocation",
+        "Pind symbol & Tarpan vidhi",
+        "Mantra chanting & Daan sankalp",
+        "Concluding Aarti"
+      ],
+      "duration": "2.5 – 3 hours",
+      "imageUrl": "/src/assets/images/puja_pitra_ghat_1798178021324.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Designated serene riverfront steps at Ram Ghat / Siddhwat area, Ujjain.",
+      "startingPriceInr": 3600,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 3600,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 5900,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 9200,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can family members abroad join?",
+          "answer": "Yes. Through live video Sankalp, the family can hear the pandit recite ancestral names and participate respectfully."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": true,
+      "published": true,
+      "popularity": 94,
+      "relatedSlugs": [
+        "narayan-bali-puja",
+        "tripindi-shraddha",
+        "kaal-sarp-dosh-puja"
+      ],
+      "id": "puja-3",
+      "seoTitle": "Pitra Dosh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Reverent ancestral peace and tarpan ceremony performed on the banks of the sacred Shipra River.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "bhat-puja",
+      "name": "Bhat Puja",
+      "hindiName": "भात पूजा",
+      "categorySlug": "marriage-relationships",
+      "shortIntro": "Traditional Ujjain rice-offering ritual invoking cooling harmony and blessings for Mars-related peace.",
+      "description": "Mangal Bhat Puja is a distinct Ujjain tradition where sanctified cooked rice (bhat) is offered alongside red flowers, kumkum, and Vedic mantras dedicated to Mars. Our pandits arrange all ingredients cleanly and guide devotees step by step.",
+      "significance": "Bhat Puja is one of the most recognized traditional observances performed by families visiting Ujjain.",
+      "purpose": "Offered traditionally to bring calmness, mutual understanding, and marital readiness.",
+      "whoCanPerform": "Devotees advised to perform Bhat Puja individually or with family.",
+      "traditionalBenefits": [
+        "Preserves authentic Ujjain ritual lineage",
+        "Simple, focused 2-hour devotional procedure",
+        "Full rice & fresh floral offering handled by pandit"
+      ],
+      "samagri": [
+        "Freshly prepared sacred rice (bhat)",
+        "Red hibiscus & marigold",
+        "Gulal, sandalwood & honey",
+        "Copper lota & red cloth"
+      ],
+      "procedure": [
+        "Ganesh Vandana & Sankalp",
+        "Abhishek & Bhat alankar",
+        "Mangal Stotra recitation",
+        "Aarti & Prasad distribution"
+      ],
+      "duration": "1.5 – 2 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private ritual sanctum near Mangalnath area, Ujjain (not an official temple ticket).",
+      "disclaimer": "Arranged as a private ritual service; official temple committee timings and rules apply if visiting the main premises.",
+      "startingPriceInr": 2500,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2500,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4100,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 6400,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the rice offering arranged by you?",
+          "answer": "Yes, fresh sattvic rice and complete samagri are included in every package."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 4,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": true,
+      "published": true,
+      "popularity": 92,
+      "relatedSlugs": [
+        "mangal-dosh-puja",
+        "vivah-badha-nivaran-puja",
+        "gauri-shankar-puja"
+      ],
+      "id": "puja-4",
+      "seoTitle": "Bhat Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Traditional Ujjain rice-offering ritual invoking cooling harmony and blessings for Mars-related peace.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "mahamrityunjaya-jaap",
+      "name": "Mahamrityunjaya Jaap",
+      "hindiName": "महामृत्युंजय जाप",
+      "categorySlug": "special-pujas",
+      "shortIntro": "Sacred Vedic chanting dedicated to Lord Shiva for inner strength, recovery prayers, and longevity.",
+      "description": "Mahamrityunjaya Jaap is a deeply revered mantra recitation conducted by disciplined Vedic scholars. Choose from focused daily jaap or multi-pandit sankalp sessions accompanied by Abhishek and closing havan.",
+      "significance": "Drawn from the Rigveda, the Tryambakam mantra is chanted across India for courage, serenity, and well-being.",
+      "purpose": "To offer devotional prayers for good health, inner resilience, and family protection.",
+      "whoCanPerform": "Any devotee or family praying for a loved one’s strength and spiritual peace.",
+      "traditionalBenefits": [
+        "Creates deeply calming devotional resonance",
+        "Performed with strict pronunciation by trained Vedic scholars",
+        "Flexible live video updates for remote families"
+      ],
+      "samagri": [
+        "Bilva leaves & milk",
+        "Ghee, honey & curd",
+        "Rudraksha mala",
+        "White flowers & camphor",
+        "Havan herbs"
+      ],
+      "procedure": [
+        "Sankalp with devotee names",
+        "Ganesh & Shiva Abhishek",
+        "Dedicated mantra jaap count",
+        "Dashansh havan & Aarti"
+      ],
+      "duration": "3 – 4 hours",
+      "imageUrl": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Dedicated Vedic chanting room near Mahakal corridor area, Ujjain.",
+      "disclaimer": "This is a spiritual prayer service and not a substitute for professional medical care.",
+      "startingPriceInr": 4500,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 4500,
+          "duration": "3 – 4 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 7400,
+          "duration": "3 – 4 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 11500,
+          "duration": "3 – 4 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will I receive a live link during the chanting?",
+          "answer": "Yes, Standard and Premium online packages include live video call check-in and completion clip."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": true,
+      "published": true,
+      "popularity": 93,
+      "relatedSlugs": [
+        "rudrabhishek",
+        "shiv-puja",
+        "laghu-rudra-puja"
+      ],
+      "id": "puja-5",
+      "seoTitle": "Mahamrityunjaya Jaap in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Sacred Vedic chanting dedicated to Lord Shiva for inner strength, recovery prayers, and longevity.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "rudrabhishek",
+      "name": "Rudrabhishek Puja",
+      "hindiName": "रुद्राभिषेक पूजा",
+      "categorySlug": "special-pujas",
+      "shortIntro": "Sacred bathing ritual of the Shiva Lingam accompanied by Sri Rudram chanting from Yajurveda.",
+      "description": "Rudrabhishek invokes auspicious grace through rhythmic chanting of Namakam and Chamakam while offering pure water, raw milk, honey, sugarcane juice, and bilva leaves to Lord Shiva.",
+      "significance": "Considered one of the purest forms of Shiva worship, especially meaningful on Mondays, Pradosh, and Shravan.",
+      "purpose": "For peace of mind, devotional gratitude, and removing inner negativity.",
+      "whoCanPerform": "Individuals, couples, and families seeking Shiva blessings.",
+      "traditionalBenefits": [
+        "Uplifting Vedic chanting of Sri Rudram",
+        "Purifies personal Sankalp with sacred panchamrit",
+        "Available in both individual and multi-pandit options"
+      ],
+      "samagri": [
+        "Raw cow milk & curd",
+        "Honey, ghee & Gangajal",
+        "Fresh bel patra & dhatura",
+        "White jasmine & sandalwood"
+      ],
+      "procedure": [
+        "Ganesh & Kalash invocation",
+        "Panchamrit Abhishek",
+        "Sri Rudram chanting",
+        "Shringar, Bhog & Aarti"
+      ],
+      "duration": "1.5 – 2 hours",
+      "imageUrl": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private Shiva sanctum arrangement in central Ujjain.",
+      "startingPriceInr": 2100,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2100,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 3500,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 5400,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can we book on Shravan Mondays?",
+          "answer": "Yes, early booking is recommended as Monday slots fill quickly."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 4,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": true,
+      "published": true,
+      "popularity": 96,
+      "relatedSlugs": [
+        "mahamrityunjaya-jaap",
+        "shiv-puja",
+        "kaal-sarp-dosh-puja"
+      ],
+      "id": "puja-6",
+      "seoTitle": "Rudrabhishek Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Sacred bathing ritual of the Shiva Lingam accompanied by Sri Rudram chanting from Yajurveda.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "shrapit-dosh-puja",
+      "name": "Shrapit Dosh Puja",
+      "hindiName": "श्रापित दोष पूजा",
+      "categorySlug": "dosh-nivaran",
+      "shortIntro": "Traditional Saturn–Rahu peace ceremony focusing on karmic balance and disciplined chanting.",
+      "description": "Shrapit Dosh Puja brings together Shani and Rahu mantra chanting, Rudra prayers, and charity sankalp to cultivate inner steadiness and family harmony.",
+      "significance": "Recommended by practitioners when Saturn and Rahu align closely in a traditional chart reading.",
+      "purpose": "To offer respectful shanti prayers and cultivate patience during challenging life phases.",
+      "whoCanPerform": "Devotees guided toward Shani-Rahu peace observances.",
+      "traditionalBenefits": [
+        "Harmonious Vedic chants",
+        "Combined Shani, Rahu, and Shiva prayers",
+        "Full guidance by experienced acharyas"
+      ],
+      "samagri": [
+        "Black sesame & mustard oil",
+        "Blue flowers & iron ring symbol",
+        "Havan samagri",
+        "Dry coconut"
+      ],
+      "procedure": [
+        "Sankalp & Ganesh Puja",
+        "Navgrah & Shani-Rahu Stotra",
+        "Havan",
+        "Aarti & Daan Sankalp"
+      ],
+      "duration": "2.5 – 3 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual courtyard near Triveni area.",
+      "startingPriceInr": 3800,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 3800,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 6300,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 9700,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 79,
+      "relatedSlugs": [
+        "pitra-dosh-puja",
+        "shani-shanti-puja",
+        "kaal-sarp-dosh-puja"
+      ],
+      "id": "puja-7",
+      "seoTitle": "Shrapit Dosh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Traditional Saturn–Rahu peace ceremony focusing on karmic balance and disciplined chanting.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "navgrah-shanti-puja",
+      "name": "Navgrah Shanti Puja",
+      "hindiName": "नवग्रह शांति पूजा",
+      "categorySlug": "grah-shanti",
+      "shortIntro": "Balanced worship of all nine Vedic celestial grahas for auspicious beginnings and peace.",
+      "description": "Navgrah Shanti Puja honors Surya, Chandra, Mangal, Budh, Guru, Shukra, Shani, Rahu, and Ketu using nine colored offerings, dedicated mantras, and nine-wood havan.",
+      "significance": "Often performed before weddings, housewarmings, or major personal milestones.",
+      "purpose": "To seek equilibrium and auspicious blessings across all aspects of daily life.",
+      "whoCanPerform": "Families and individuals celebrating new beginnings or seeking planetary harmony.",
+      "traditionalBenefits": [
+        "Comprehensive nine-planet invocation",
+        "Calming home-friendly Sankalp",
+        "Complete samagri provided"
+      ],
+      "samagri": [
+        "Nine-color grains & cloth pieces",
+        "Navsamidha havan sticks",
+        "Brass kalash & coconut",
+        "Ghee & incense"
+      ],
+      "procedure": [
+        "Kalash & Ganesh Puja",
+        "Navgrah Mandal Sthapana",
+        "Graha mantra ahuti",
+        "Purnahuti & Aarti"
+      ],
+      "duration": "2.5 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Dedicated Vedic mandap in Ujjain.",
+      "startingPriceInr": 3400,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 3400,
+          "duration": "2.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 5600,
+          "duration": "2.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 8700,
+          "duration": "2.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 88,
+      "relatedSlugs": [
+        "shani-shanti-puja",
+        "rahu-shanti-puja",
+        "mangal-dosh-puja"
+      ],
+      "id": "puja-8",
+      "seoTitle": "Navgrah Shanti Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Balanced worship of all nine Vedic celestial grahas for auspicious beginnings and peace.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "grahan-dosh-puja",
+      "name": "Grahan Dosh Puja",
+      "hindiName": "ग्रहण दोष पूजा",
+      "categorySlug": "dosh-nivaran",
+      "shortIntro": "Focused peace ritual invoking Surya, Chandra, Rahu, and Ketu for mental clarity.",
+      "description": "Performed according to traditional Vedic procedures to address Sun-Rahu or Moon-Ketu conjunction prayers with calm devotion.",
+      "significance": "Encourages inner poise and emotional grounding through light and water offerings.",
+      "purpose": "For clarity, steady focus, and devotional peace.",
+      "whoCanPerform": "Devotees advised to seek Grahan yoga shanti.",
+      "traditionalBenefits": [
+        "Targeted Surya-Chandra mantras",
+        "Includes Rahu-Ketu shanti",
+        "Live video Sankalp option"
+      ],
+      "samagri": [
+        "White & red flowers",
+        "Copper & silver vessels",
+        "Wheat, rice & sesame",
+        "Ghee lamp"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Graha mantra recitation",
+        "Havan",
+        "Aarti"
+      ],
+      "duration": "2 hours",
+      "imageUrl": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Serene private hall near Ram Ghat, Ujjain.",
+      "startingPriceInr": 2900,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2900,
+          "duration": "2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4800,
+          "duration": "2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 7400,
+          "duration": "2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 73,
+      "relatedSlugs": [
+        "navgrah-shanti-puja",
+        "rahu-shanti-puja"
+      ],
+      "id": "puja-9",
+      "seoTitle": "Grahan Dosh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Focused peace ritual invoking Surya, Chandra, Rahu, and Ketu for mental clarity.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "angarak-dosh-puja",
+      "name": "Angarak Dosh Puja",
+      "hindiName": "अंगारक दोष पूजा",
+      "categorySlug": "dosh-nivaran",
+      "shortIntro": "Traditional Mars–Rahu pacification ritual performed with disciplined Vedic chanting.",
+      "description": "Combines Mangal and Rahu shanti mantras alongside cooling water abhishek and havan.",
+      "significance": "Traditionally sought to cultivate calm temperament and steady judgment.",
+      "purpose": "Prayers for patience, harmony, and constructive energy.",
+      "whoCanPerform": "Individuals seeking balance regarding Mars–Rahu placements.",
+      "traditionalBenefits": [
+        "Combines Mangal and Rahu prayers",
+        "Performed in Ujjain by senior scholars"
+      ],
+      "samagri": [
+        "Red sandalwood",
+        "Masoor dal & urad dal",
+        "Copper vessel",
+        "Havan herbs"
+      ],
+      "procedure": [
+        "Ganesh Vandana",
+        "Mangal-Rahu invocation",
+        "Jaap & Havan",
+        "Aarti"
+      ],
+      "duration": "2.5 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private ritual courtyard near Mangalnath Road, Ujjain.",
+      "startingPriceInr": 3500,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 3500,
+          "duration": "2.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 5800,
+          "duration": "2.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 8900,
+          "duration": "2.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 72,
+      "relatedSlugs": [
+        "mangal-dosh-puja",
+        "bhat-puja"
+      ],
+      "id": "puja-10",
+      "seoTitle": "Angarak Dosh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Traditional Mars–Rahu pacification ritual performed with disciplined Vedic chanting.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "guru-chandal-dosh-puja",
+      "name": "Guru Chandal Dosh Puja",
+      "hindiName": "गुरु चांडाल दोष पूजा",
+      "categorySlug": "dosh-nivaran",
+      "shortIntro": "Invoking Brihaspati (Jupiter) wisdom prayers alongside Rahu–Ketu shanti.",
+      "description": "A serene ritual emphasizing wisdom, focus, and ethical clarity through Vishnu and Brihaspati chanting.",
+      "significance": "Traditionally observed by students, professionals, and families seeking guidance.",
+      "purpose": "For clear decision-making and devotional tranquility.",
+      "whoCanPerform": "Individuals or families consulting for Guru Chandal shanti.",
+      "traditionalBenefits": [
+        "Yellow flower & turmeric offerings",
+        "Includes Vishnu Sahasranama option"
+      ],
+      "samagri": [
+        "Yellow cloth & chana dal",
+        "Turmeric & saffron",
+        "Brass kalash",
+        "Havan samagri"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Brihaspati & Vishnu Puja",
+        "Rahu shanti ahuti",
+        "Aarti"
+      ],
+      "duration": "2.5 hours",
+      "imageUrl": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private Vedic hall, Ujjain.",
+      "startingPriceInr": 3300,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 3300,
+          "duration": "2.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 5400,
+          "duration": "2.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 8400,
+          "duration": "2.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 70,
+      "relatedSlugs": [
+        "brihaspati-grah-shanti",
+        "navgrah-shanti-puja"
+      ],
+      "id": "puja-11",
+      "seoTitle": "Guru Chandal Dosh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Invoking Brihaspati (Jupiter) wisdom prayers alongside Rahu–Ketu shanti.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "vivah-badha-nivaran-puja",
+      "name": "Vivah Badha Nivaran Puja",
+      "hindiName": "विवाह बाधा निवारण पूजा",
+      "categorySlug": "marriage-relationships",
+      "shortIntro": "Devotional prayers honoring Shiva–Parvati and Katyayani for harmonious marital beginnings.",
+      "description": "Performed respectfully for families praying for smooth progress and mutual understanding in marriage alliances.",
+      "significance": "Rooted in timeless devotion to Gauri Shankar as ideals of partnership.",
+      "purpose": "For harmony, patience, and auspicious marital blessings.",
+      "whoCanPerform": "Individuals or parents offering prayers on behalf of their children.",
+      "traditionalBenefits": [
+        "Includes Katyayani & Gauri Shankar prayers",
+        "Calm family participation"
+      ],
+      "samagri": [
+        "Turmeric, kumkum & sindoor",
+        "Yellow & red garlands",
+        "Coconut & dry fruits",
+        "Kalash"
+      ],
+      "procedure": [
+        "Ganesh Puja",
+        "Gauri Shankar Abhishek",
+        "Mantra recitation",
+        "Aarti"
+      ],
+      "duration": "2 hours",
+      "imageUrl": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Serene mandap in Ujjain.",
+      "startingPriceInr": 2800,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2800,
+          "duration": "2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4600,
+          "duration": "2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 7100,
+          "duration": "2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 81,
+      "relatedSlugs": [
+        "gauri-shankar-puja",
+        "bhat-puja",
+        "swayamvar-parvati-jaap"
+      ],
+      "id": "puja-12",
+      "seoTitle": "Vivah Badha Nivaran Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Devotional prayers honoring Shiva–Parvati and Katyayani for harmonious marital beginnings.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "gauri-shankar-puja",
+      "name": "Gauri Shankar Puja",
+      "hindiName": "गौरी शंकर पूजा",
+      "categorySlug": "marriage-relationships",
+      "shortIntro": "Celebration of divine partnership honoring Goddess Parvati and Lord Shiva.",
+      "description": "A heartfelt ritual invoking mutual trust, affection, and shared purpose for couples and families.",
+      "significance": "Shiva and Parvati embody balance, compassion, and enduring devotion.",
+      "purpose": "For harmony in married life and auspicious household beginnings.",
+      "whoCanPerform": "Couples, newlyweds, and families.",
+      "traditionalBenefits": [
+        "Joint Sankalp for couples",
+        "Gentle devotional atmosphere"
+      ],
+      "samagri": [
+        "Red chunri & bangles",
+        "Bilva leaves & flowers",
+        "Panchamrit & sweets"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Gauri-Shankar worship",
+        "Shiva Parvati Stotra",
+        "Aarti"
+      ],
+      "duration": "2 hours",
+      "imageUrl": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual hall.",
+      "startingPriceInr": 2700,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2700,
+          "duration": "2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4500,
+          "duration": "2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 6900,
+          "duration": "2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 77,
+      "relatedSlugs": [
+        "vivah-badha-nivaran-puja",
+        "bhat-puja"
+      ],
+      "id": "puja-13",
+      "seoTitle": "Gauri Shankar Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Celebration of divine partnership honoring Goddess Parvati and Lord Shiva.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "swayamvar-parvati-jaap",
+      "name": "Swayamvar Parvati Jaap",
+      "hindiName": "स्वयंवर पार्वती जाप",
+      "categorySlug": "marriage-relationships",
+      "shortIntro": "Devotional mantra recitation seeking Goddess Parvati’s grace for harmonious relationships.",
+      "description": "Structured chanting of the Swayamvar Parvati mantra accompanied by kalash invocation and closing havan.",
+      "significance": "Traditionally chanted with pure devotion for grace and understanding.",
+      "purpose": "Seeking blessings for a supportive life partner and lasting warmth.",
+      "whoCanPerform": "Devotees and family representatives.",
+      "traditionalBenefits": [
+        "Pure Vedic chanting",
+        "Remote Sankalp supported"
+      ],
+      "samagri": [
+        "Red flowers",
+        "Chunri & kumkum",
+        "Saffron milk & fruits"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Mantra jaap",
+        "Havan",
+        "Aarti"
+      ],
+      "duration": "2.5 hours",
+      "imageUrl": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual room.",
+      "startingPriceInr": 3200,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 3200,
+          "duration": "2.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 5300,
+          "duration": "2.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 8200,
+          "duration": "2.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 74,
+      "relatedSlugs": [
+        "gauri-shankar-puja",
+        "vivah-badha-nivaran-puja"
+      ],
+      "id": "puja-14",
+      "seoTitle": "Swayamvar Parvati Jaap in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Devotional mantra recitation seeking Goddess Parvati’s grace for harmonious relationships.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "shani-shanti-puja",
+      "name": "Shani Shanti Puja",
+      "hindiName": "शनि शांति पूजा",
+      "categorySlug": "grah-shanti",
+      "shortIntro": "Saturday Vedic observance honoring Lord Shani for patience, resilience, and steady progress.",
+      "description": "Includes Dasharatha Krut Shani Stotra, sesame oil lamp lighting, and quiet havan sankalp.",
+      "significance": "Encourages humility, perseverance, and fairness during Shani Sade Sati or Dhaiya periods.",
+      "purpose": "For emotional balance and disciplined effort.",
+      "whoCanPerform": "Devotees seeking Saturn peace prayers.",
+      "traditionalBenefits": [
+        "Authentic Saturday observances",
+        "Daan sankalp included"
+      ],
+      "samagri": [
+        "Sesame oil & black til",
+        "Blue/black cloth",
+        "Shami leaves",
+        "Incense"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Shani Abhishek & Stotra",
+        "Havan",
+        "Aarti"
+      ],
+      "duration": "2 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private hall near Triveni area, Ujjain.",
+      "startingPriceInr": 2600,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2600,
+          "duration": "2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4300,
+          "duration": "2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 6600,
+          "duration": "2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 85,
+      "relatedSlugs": [
+        "navgrah-shanti-puja",
+        "shrapit-dosh-puja"
+      ],
+      "id": "puja-15",
+      "seoTitle": "Shani Shanti Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Saturday Vedic observance honoring Lord Shani for patience, resilience, and steady progress.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "rahu-shanti-puja",
+      "name": "Rahu Shanti Puja",
+      "hindiName": "राहु शांति पूजा",
+      "categorySlug": "grah-shanti",
+      "shortIntro": "Dedicated Rahu mantra chanting and havan for focus and calm mental clarity.",
+      "description": "Traditional Vedic ritual offering calm prayers to balance restlessness and foster grounded thinking.",
+      "significance": "Often performed during Rahu Mahadasha or Antardasha.",
+      "purpose": "To seek steady discernment and calm.",
+      "whoCanPerform": "Devotees consulting for Rahu shanti.",
+      "traditionalBenefits": [
+        "Disciplined Vedic jaap",
+        "Live video option included"
+      ],
+      "samagri": [
+        "Black sesame",
+        "Coconut",
+        "Durva grass",
+        "Havan herbs"
+      ],
+      "procedure": [
+        "Ganesh Vandana",
+        "Rahu jaap",
+        "Havan",
+        "Aarti"
+      ],
+      "duration": "2 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual hall.",
+      "startingPriceInr": 2400,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2400,
+          "duration": "2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4000,
+          "duration": "2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 6100,
+          "duration": "2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 71,
+      "relatedSlugs": [
+        "navgrah-shanti-puja",
+        "kaal-sarp-dosh-puja"
+      ],
+      "id": "puja-16",
+      "seoTitle": "Rahu Shanti Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Dedicated Rahu mantra chanting and havan for focus and calm mental clarity.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "brihaspati-grah-shanti",
+      "name": "Brihaspati Grah Shanti",
+      "hindiName": "बृहस्पति ग्रह शांति",
+      "categorySlug": "grah-shanti",
+      "shortIntro": "Thursday worship honoring Guru (Jupiter) for wisdom, learning, and family grace.",
+      "description": "Features yellow floral offerings, Brihaspati mantra chanting, and traditional havan.",
+      "significance": "Guru symbolizes knowledge, ethics, and benevolent guidance.",
+      "purpose": "For educational clarity, counsel, and household peace.",
+      "whoCanPerform": "Students, professionals, and families.",
+      "traditionalBenefits": [
+        "Sattvic Thursday ritual",
+        "Full samagri included"
+      ],
+      "samagri": [
+        "Chana dal",
+        "Turmeric",
+        "Yellow flowers & cloth",
+        "Saffron"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Brihaspati Puja",
+        "Jaap & Havan",
+        "Aarti"
+      ],
+      "duration": "2 hours",
+      "imageUrl": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual courtyard.",
+      "startingPriceInr": 2400,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2400,
+          "duration": "2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4000,
+          "duration": "2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 6100,
+          "duration": "2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 68,
+      "relatedSlugs": [
+        "navgrah-shanti-puja",
+        "guru-chandal-dosh-puja"
+      ],
+      "id": "puja-17",
+      "seoTitle": "Brihaspati Grah Shanti in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Thursday worship honoring Guru (Jupiter) for wisdom, learning, and family grace.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "laghu-rudra-puja",
+      "name": "Laghu Rudra Puja",
+      "hindiName": "लघु रुद्र पूजा",
+      "categorySlug": "special-pujas",
+      "shortIntro": "Elaborate multi-pandit Shiva Abhishek involving 121 recitations of Sri Rudram.",
+      "description": "A deeply reverent group chanting ceremony performed by multiple Vedic pandits with continuous abhishek and dashansh havan.",
+      "significance": "Performed on sacred occasions for collective family well-being and gratitude.",
+      "purpose": "High devotional offering to Lord Shiva.",
+      "whoCanPerform": "Families seeking an extended Vedic ceremony.",
+      "traditionalBenefits": [
+        "Multi-pandit synchronized recitation",
+        "Complete havan & recording options"
+      ],
+      "samagri": [
+        "Extensive panchamrit",
+        "Fresh bilva leaves",
+        "Saffron & sandalwood",
+        "Full havan herbs"
+      ],
+      "procedure": [
+        "Sankalp",
+        "11-pandit / extended Rudram recitation",
+        "Continuous Abhishek",
+        "Purnahuti & Aarti"
+      ],
+      "duration": "4 – 5 hours",
+      "imageUrl": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Spacious Vedic hall in central Ujjain.",
+      "startingPriceInr": 11000,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 11000,
+          "duration": "4 – 5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 18200,
+          "duration": "4 – 5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 28000,
+          "duration": "4 – 5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM"
+      ],
+      "maxBookingsPerSlot": 1,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 82,
+      "relatedSlugs": [
+        "rudrabhishek",
+        "mahamrityunjaya-jaap"
+      ],
+      "id": "puja-18",
+      "seoTitle": "Laghu Rudra Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Elaborate multi-pandit Shiva Abhishek involving 121 recitations of Sri Rudram.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "satyanarayan-katha",
+      "name": "Satyanarayan Katha",
+      "hindiName": "सत्यनारायण कथा",
+      "categorySlug": "special-pujas",
+      "shortIntro": "Joyous household storytelling and Lord Vishnu worship celebrating gratitude and milestones.",
+      "description": "Includes full recitation of the five traditional chapters of Satyanarayan Katha, tulsi offerings, panchamrit prasad, and concluding Aarti.",
+      "significance": "Popular on Purnima, anniversaries, and new ventures across Indian homes.",
+      "purpose": "For thankfulness, family unity, and auspicious harmony.",
+      "whoCanPerform": "Families, couples, and elders.",
+      "traditionalBenefits": [
+        "Five-chapter Katha recitation",
+        "Ideal for live family video call"
+      ],
+      "samagri": [
+        "Tulsi leaves",
+        "Rava prasad ingredients",
+        "Banana & seasonal fruits",
+        "Yellow flowers"
+      ],
+      "procedure": [
+        "Ganesh & Kalash Puja",
+        "Katha recitation",
+        "Prasad bhog",
+        "Aarti"
+      ],
+      "duration": "2 hours",
+      "imageUrl": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual courtyard or live online stream.",
+      "startingPriceInr": 2100,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2100,
+          "duration": "2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 3500,
+          "duration": "2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 5400,
+          "duration": "2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 4,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 84,
+      "relatedSlugs": [
+        "ganesh-puja",
+        "lakshmi-puja"
+      ],
+      "id": "puja-19",
+      "seoTitle": "Satyanarayan Katha in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Joyous household storytelling and Lord Vishnu worship celebrating gratitude and milestones.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "ganesh-puja",
+      "name": "Ganesh Puja",
+      "hindiName": "गणेश पूजा",
+      "categorySlug": "special-pujas",
+      "shortIntro": "Auspicious invocation of Lord Ganesha before new beginnings, homes, or business milestones.",
+      "description": "Traditional Shodashopchar worship featuring Atharvashirsha recitation, durva grass, and modak prasad offering.",
+      "significance": "Lord Ganesha is revered as the remover of obstacles and lord of wisdom.",
+      "purpose": "For clarity and auspicious starts.",
+      "whoCanPerform": "Individuals, families, and founders.",
+      "traditionalBenefits": [
+        "Crisp traditional vidhi",
+        "Perfect for remote families"
+      ],
+      "samagri": [
+        "Durva grass",
+        "Red hibiscus",
+        "Modak/laddoo",
+        "Supari & kalash"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Shodashopchar Ganesh Puja",
+        "Atharvashirsha",
+        "Aarti"
+      ],
+      "duration": "1.5 hours",
+      "imageUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual hall.",
+      "startingPriceInr": 1800,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 1800,
+          "duration": "1.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 3000,
+          "duration": "1.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 4600,
+          "duration": "1.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 4,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 80,
+      "relatedSlugs": [
+        "satyanarayan-katha",
+        "lakshmi-puja"
+      ],
+      "id": "puja-20",
+      "seoTitle": "Ganesh Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Auspicious invocation of Lord Ganesha before new beginnings, homes, or business milestones.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "lakshmi-puja",
+      "name": "Lakshmi Puja",
+      "hindiName": "लक्ष्मी पूजा",
+      "categorySlug": "special-pujas",
+      "shortIntro": "Sacred invocation of Goddess Lakshmi and Ganesh for ethical prosperity and household serenity.",
+      "description": "Features lotus offerings, Kanakadhara or Sri Suktam recitation, and ghee lamp aarti.",
+      "significance": "Observed on Fridays, Diwali, and auspicious business openings.",
+      "purpose": "Seeking abundance paired with gratitude and mindfulness.",
+      "whoCanPerform": "Families and business owners.",
+      "traditionalBenefits": [
+        "Includes Sri Suktam recitation",
+        "Remote Sankalp supported"
+      ],
+      "samagri": [
+        "Lotus or pink flowers",
+        "Akshat & kumkum",
+        "Camphor & ghee lamps",
+        "Sweets"
+      ],
+      "procedure": [
+        "Ganesh Vandana",
+        "Sri Suktam & Lakshmi Puja",
+        "Aarti"
+      ],
+      "duration": "1.5 – 2 hours",
+      "imageUrl": "/src/assets/images/ujjain_ram_ghat_aarti_1798178023481.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ujjain ritual sanctum.",
+      "startingPriceInr": 2500,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2500,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 4100,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 6400,
+          "duration": "1.5 – 2 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "08:30 AM",
+        "10:30 AM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 78,
+      "relatedSlugs": [
+        "ganesh-puja",
+        "satyanarayan-katha"
+      ],
+      "id": "puja-21",
+      "seoTitle": "Lakshmi Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Sacred invocation of Goddess Lakshmi and Ganesh for ethical prosperity and household serenity.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "narayan-bali-puja",
+      "name": "Narayan Bali Puja",
+      "hindiName": "नारायण बलि पूजा",
+      "categorySlug": "pitru-rituals",
+      "shortIntro": "Solemn ancestral peace ceremony performed with reverence and traditional Vedic rites.",
+      "description": "Arranged thoughtfully in Ujjain for families seeking structured ancestral rites conducted under senior pandits near the Shipra River.",
+      "significance": "Traditionally offered for peace of departed souls and family closure.",
+      "purpose": "Respectful fulfillment of ancestral duties.",
+      "whoCanPerform": "Families accompanied by elder representatives.",
+      "traditionalBenefits": [
+        "Compassionate senior Acharya guidance",
+        "Private peaceful river ghat setting"
+      ],
+      "samagri": [
+        "Barley, rice & sesame",
+        "Kusha grass",
+        "White vastra",
+        "Kalash & tarpan items"
+      ],
+      "procedure": [
+        "Ghat Sankalp",
+        "Vishnu-Brahma-Shiva invocation",
+        "Pind symbol vidhi",
+        "Tarpan & Shanti"
+      ],
+      "duration": "3.5 – 4 hours",
+      "imageUrl": "/src/assets/images/puja_pitra_ghat_1798178021324.jpg",
+      "onlineAvailable": false,
+      "offlineAvailable": true,
+      "liveVideoSupported": false,
+      "venueInfo": "Designated serene riverfront area, Ujjain (in-person recommended).",
+      "startingPriceInr": 6500,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 6500,
+          "duration": "3.5 – 4 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": false,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 10700,
+          "duration": "3.5 – 4 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": false,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 16600,
+          "duration": "3.5 – 4 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": false,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is this ritual offline?",
+          "answer": "Traditional practice recommends physical presence near the sacred river for Narayan Bali rites."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 86,
+      "relatedSlugs": [
+        "pitra-dosh-puja",
+        "tripindi-shraddha"
+      ],
+      "id": "puja-22",
+      "seoTitle": "Narayan Bali Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Solemn ancestral peace ceremony performed with reverence and traditional Vedic rites.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "tripindi-shraddha",
+      "name": "Tripindi Shraddha",
+      "hindiName": "त्रिपिंडी श्राद्ध",
+      "categorySlug": "pitru-rituals",
+      "shortIntro": "Traditional three-pind ancestral offering symbolizing remembrance of three generations.",
+      "description": "Calm, disciplined ritual paying homage to ancestors with gratitude, tarpan, and Vishnu-Rudra prayers along the Shipra River.",
+      "significance": "Traditionally observed by families wishing to honor multi-generational lineage.",
+      "purpose": "Peaceful remembrance and harmony.",
+      "whoCanPerform": "Families seeking traditional Shraddha rites in Ujjain.",
+      "traditionalBenefits": [
+        "Respectful private ghat arrangement",
+        "Complete samagri & pandit guidance"
+      ],
+      "samagri": [
+        "Rice, barley & wheat flour",
+        "Black sesame & kusha",
+        "Tulsi & white flowers",
+        "Copper lota"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Three-pind invocation",
+        "Tarpan",
+        "Daan & Aarti"
+      ],
+      "duration": "2.5 – 3 hours",
+      "imageUrl": "/src/assets/images/puja_pitra_ghat_1798178021324.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ram Ghat / Siddhwat riverside pavilion, Ujjain.",
+      "startingPriceInr": 4200,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 4200,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 6900,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 10700,
+          "duration": "2.5 – 3 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 83,
+      "relatedSlugs": [
+        "pitra-dosh-puja",
+        "narayan-bali-puja"
+      ],
+      "id": "puja-23",
+      "seoTitle": "Tripindi Shraddha in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Traditional three-pind ancestral offering symbolizing remembrance of three generations.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "harsiddhi-mata-puja",
+      "name": "Harsiddhi Mata Puja",
+      "hindiName": "हरसिद्धि माता पूजा",
+      "categorySlug": "ujjain-special",
+      "shortIntro": "Devotional Shakti worship arranged privately in Ujjain with traditional floral and kumkum offerings.",
+      "description": "Private devotional sankalp and Devi chanting inspired by the revered Shakti Peeth heritage of Ujjain.",
+      "significance": "Harsiddhi is among the most cherished sacred sites of Ujjain, celebrated for its towering lamp pillars.",
+      "purpose": "Seeking courage, serenity, and protective blessings.",
+      "whoCanPerform": "Families and devotees honoring Maa Harsiddhi.",
+      "traditionalBenefits": [
+        "Includes Durga/Devi Saptashati excerpt",
+        "Private Sankalp arrangement"
+      ],
+      "samagri": [
+        "Red chunri & hibiscus",
+        "Kumkum & bangles",
+        "Coconut & sweets",
+        "Ghee lamp"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Devi invocation & chanting",
+        "Aarti & Prasad"
+      ],
+      "duration": "1.5 hours",
+      "imageUrl": "/src/assets/images/ujjain_ram_ghat_aarti_1798178023481.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private ritual courtyard near Harsiddhi zone, Ujjain.",
+      "disclaimer": "Independent private puja service; no claim of official temple administration affiliation.",
+      "startingPriceInr": 2200,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2200,
+          "duration": "1.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 3600,
+          "duration": "1.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 5600,
+          "duration": "1.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "08:30 AM",
+        "10:30 AM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 79,
+      "relatedSlugs": [
+        "kal-bhairav-puja",
+        "mahakaleshwar-darshan-assistance"
+      ],
+      "id": "puja-24",
+      "seoTitle": "Harsiddhi Mata Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Devotional Shakti worship arranged privately in Ujjain with traditional floral and kumkum offerings.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "kal-bhairav-puja",
+      "name": "Kal Bhairav Puja",
+      "hindiName": "काल भैरव पूजा",
+      "categorySlug": "ujjain-special",
+      "shortIntro": "Traditional Ujjain protective prayer invoking Lord Kal Bhairav with disciplined Vedic procedure.",
+      "description": "Private Bhairav Ashtakam chanting and sattvic offering arrangement performed respectfully by Ujjain pandits.",
+      "significance": "Lord Kal Bhairav is revered as the traditional guardian deity of ancient Ujjain.",
+      "purpose": "Prayers for courage, discipline, and protection during travels or transitions.",
+      "whoCanPerform": "Devotees honoring Ujjain’s traditional guardian heritage.",
+      "traditionalBenefits": [
+        "Recitation of Kal Bhairav Ashtakam",
+        "Respectful sattvic protocol"
+      ],
+      "samagri": [
+        "Mustard oil lamp",
+        "Black sesame & flowers",
+        "Incense & coconut",
+        "Sweets"
+      ],
+      "procedure": [
+        "Sankalp",
+        "Bhairav Ashtakam",
+        "Prasad offering",
+        "Aarti"
+      ],
+      "duration": "1.5 hours",
+      "imageUrl": "/src/assets/images/ujjain_ram_ghat_aarti_1798178023481.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Private arrangement near Kal Bhairav Road, Ujjain.",
+      "disclaimer": "Private ritual arrangement; independent of official temple committee counters.",
+      "startingPriceInr": 2300,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 2300,
+          "duration": "1.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 3800,
+          "duration": "1.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 5900,
+          "duration": "1.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM",
+        "02:00 PM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 3,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 76,
+      "relatedSlugs": [
+        "harsiddhi-mata-puja",
+        "rudrabhishek"
+      ],
+      "id": "puja-25",
+      "seoTitle": "Kal Bhairav Puja in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Traditional Ujjain protective prayer invoking Lord Kal Bhairav with disciplined Vedic procedure.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "ram-ghat-tarpan",
+      "name": "Ram Ghat Tarpan",
+      "hindiName": "राम घाट तर्पण",
+      "categorySlug": "ujjain-special",
+      "shortIntro": "Calm sunrise river offering and Shipra Aarti sankalp along Ujjain’s historic stone steps.",
+      "description": "Guided early-morning river tarpan honoring ancestors and concluding with a peaceful Shipra diya offering.",
+      "significance": "Ram Ghat is among India’s oldest sacred bathing ghats, gathering pilgrims every dawn and dusk.",
+      "purpose": "Gratitude, ancestral peace, and quiet reflection.",
+      "whoCanPerform": "Visitors to Ujjain and remote devotees requesting sunrise sankalp.",
+      "traditionalBenefits": [
+        "Peaceful sunrise timing",
+        "Eco-friendly marigold & diya offering"
+      ],
+      "samagri": [
+        "Kusha grass",
+        "Sesame seeds",
+        "Fresh marigolds",
+        "Clay diyas"
+      ],
+      "procedure": [
+        "Ghat arrival & purification",
+        "Tarpan offering",
+        "River diya & Aarti"
+      ],
+      "duration": "1 – 1.5 hours",
+      "imageUrl": "/src/assets/images/hero_ujjain_mahakal_1798178019976.jpg",
+      "onlineAvailable": true,
+      "offlineAvailable": true,
+      "liveVideoSupported": true,
+      "venueInfo": "Ram Ghat, Shipra Riverfront, Ujjain.",
+      "startingPriceInr": 1500,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 1500,
+          "duration": "1 – 1.5 hours",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 2500,
+          "duration": "1 – 1.5 hours",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 3800,
+          "duration": "1 – 1.5 hours",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": true,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [],
+      "timeSlots": [
+        "06:30 AM",
+        "04:30 PM"
+      ],
+      "maxBookingsPerSlot": 4,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "gotra",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 80,
+      "relatedSlugs": [
+        "pitra-dosh-puja",
+        "tripindi-shraddha"
+      ],
+      "id": "puja-26",
+      "seoTitle": "Ram Ghat Tarpan in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Calm sunrise river offering and Shipra Aarti sankalp along Ujjain’s historic stone steps.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "slug": "mahakaleshwar-darshan-assistance",
+      "name": "Ujjain Darshan & Puja Guidance",
+      "hindiName": "उज्जैन दर्शन एवं पूजा मार्गदर्शन",
+      "categorySlug": "ujjain-special",
+      "shortIntro": "Private itinerary guidance, local orientation, and ritual coordination for visiting families.",
+      "description": "Independent concierge guidance for visiting devotees seeking help planning temple timings, official booking portals, dress code etiquette, and nearby Vedic puja arrangements in Ujjain.",
+      "significance": "Helps first-time and elderly visitors navigate Ujjain smoothly and respectfully.",
+      "purpose": "Practical local orientation and respectful schedule planning.",
+      "whoCanPerform": "Visiting families, senior citizens, and overseas travelers.",
+      "traditionalBenefits": [
+        "Clear guidance on official temple portals",
+        "Coordinated local guide & puja scheduling"
+      ],
+      "samagri": [
+        "Itinerary briefing",
+        "Traditional etiquette checklist"
+      ],
+      "procedure": [
+        "Pre-arrival phone/WhatsApp briefing",
+        "Morning orientation",
+        "Coordinated private puja slot"
+      ],
+      "duration": "Half day guidance",
+      "imageUrl": "/src/assets/images/hero_ujjain_mahakal_1798178019976.jpg",
+      "onlineAvailable": false,
+      "offlineAvailable": true,
+      "liveVideoSupported": false,
+      "venueInfo": "Meeting point near Mahakal Lok main approach, Ujjain.",
+      "disclaimer": "IMPORTANT: We are an independent private service. We are NOT affiliated with Shri Mahakaleshwar Temple Management Committee and do NOT sell or guarantee official Bhasma Aarti or VIP darshan tickets. Official passes must be booked exclusively through official government/temple portals.",
+      "startingPriceInr": 1900,
+      "packages": [
+        {
+          "id": "basic",
+          "name": "Basic Puja",
+          "audience": "For individual devotees",
+          "priceInr": 1900,
+          "duration": "Half day",
+          "maxParticipants": 2,
+          "samagriIncluded": true,
+          "onlineSupport": false,
+          "recordingIncluded": false,
+          "inclusions": [
+            "1 experienced Vedic pandit",
+            "Sankalp with devotee name and gotra",
+            "Essential puja samagri & flowers",
+            "Confirmation receipt & booking tracking"
+          ]
+        },
+        {
+          "id": "standard",
+          "name": "Standard Puja",
+          "audience": "For couples & small families",
+          "priceInr": 3100,
+          "duration": "Half day",
+          "maxParticipants": 5,
+          "samagriIncluded": true,
+          "onlineSupport": false,
+          "recordingIncluded": true,
+          "inclusions": [
+            "2 experienced Vedic pandits",
+            "Complete Sankalp for family members",
+            "Full traditional samagri, kalash & havan",
+            "Live video participation link (online mode)",
+            "Completion photos & short video clip"
+          ]
+        },
+        {
+          "id": "premium",
+          "name": "Premium Puja",
+          "audience": "For extended families & special sankalp",
+          "priceInr": 4800,
+          "duration": "Half day",
+          "maxParticipants": 10,
+          "samagriIncluded": true,
+          "onlineSupport": false,
+          "recordingIncluded": true,
+          "inclusions": [
+            "3 senior Acharya pandits",
+            "Extended mantra jaap & full purnahuti havan",
+            "Premium saffron, dry fruits & sacred samagri",
+            "Dedicated live video session with Q&A",
+            "Recorded ritual video & digital certificate"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you guarantee Bhasma Aarti tickets?",
+          "answer": "No. We never claim guaranteed tickets or official affiliation. We only assist devotees with timing information and official portal awareness."
+        }
+      ],
+      "timeSlots": [
+        "06:30 AM",
+        "08:30 AM",
+        "10:30 AM"
+      ],
+      "maxBookingsPerSlot": 2,
+      "requiredFields": [
+        "firstName",
+        "lastName",
+        "mobile"
+      ],
+      "featured": false,
+      "published": true,
+      "popularity": 87,
+      "relatedSlugs": [
+        "rudrabhishek",
+        "ram-ghat-tarpan",
+        "harsiddhi-mata-puja"
+      ],
+      "id": "puja-27",
+      "seoTitle": "Ujjain Darshan & Puja Guidance in Ujjain | Online & Offline Booking — Mahakal Seva",
+      "seoDescription": "Private itinerary guidance, local orientation, and ritual coordination for visiting families.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    }
+  ],
+  "pandits": [
+    {
+      "id": "pandit-1",
+      "fullName": "Acharya Devendra Shastri",
+      "title": "Senior Vedic Scholar",
+      "avatarUrl": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "mobile": "+91 98260 11001",
+      "email": "devendra.shastri@mahakalseva.example",
+      "experienceYears": 24,
+      "specializations": [
+        "Mangal Dosh Puja",
+        "Kaal Sarp Dosh Puja",
+        "Navgrah Shanti Puja"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit",
+        "English"
+      ],
+      "bio": "Trained in Shukla Yajurveda in Ujjain, Acharya Devendra has led traditional dosh nivaran ceremonies and live online Sankalp sessions for overseas families for over two decades.",
+      "serviceAreas": [
+        "Mangalnath Road",
+        "Ram Ghat",
+        "Live Video"
+      ],
+      "availableDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "verified": true,
+      "active": true,
+      "completedCount": 412
+    },
+    {
+      "id": "pandit-2",
+      "fullName": "Pandit Rajeev Joshi",
+      "title": "Rudra & Jaap Specialist",
+      "avatarUrl": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "mobile": "+91 98260 11002",
+      "email": "rajeev.joshi@mahakalseva.example",
+      "experienceYears": 18,
+      "specializations": [
+        "Rudrabhishek Puja",
+        "Mahamrityunjaya Jaap",
+        "Laghu Rudra Puja"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit",
+        "Marathi"
+      ],
+      "bio": "Specializes in rhythmic Sri Rudram chanting and multi-pandit Laghu Rudra ceremonies near the Shipra River.",
+      "serviceAreas": [
+        "Mahakal Zone",
+        "Ram Ghat",
+        "Live Video"
+      ],
+      "availableDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "verified": true,
+      "active": true,
+      "completedCount": 329
+    },
+    {
+      "id": "pandit-3",
+      "fullName": "Acharya Mahesh Upadhyay",
+      "title": "Pitru Rituals Acharya",
+      "avatarUrl": "/src/assets/images/puja_pitra_ghat_1798178021324.jpg",
+      "mobile": "+91 98260 11003",
+      "email": "mahesh.upadhyay@mahakalseva.example",
+      "experienceYears": 27,
+      "specializations": [
+        "Pitra Dosh Puja",
+        "Narayan Bali Puja",
+        "Tripindi Shraddha",
+        "Ram Ghat Tarpan"
+      ],
+      "languages": [
+        "Hindi",
+        "Sanskrit",
+        "Gujarati"
+      ],
+      "bio": "Guides families calmly through ancestral remembrance ceremonies, Tripindi Shraddha, and early morning tarpan at Ram Ghat.",
+      "serviceAreas": [
+        "Ram Ghat",
+        "Siddhwat Area"
+      ],
+      "availableDays": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "verified": true,
+      "active": true,
+      "completedCount": 384
+    },
+    {
+      "id": "pandit-4",
+      "fullName": "Pandit Narayan Tiwari",
+      "title": "Marriage & Katha Pandit",
+      "avatarUrl": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "mobile": "+91 98260 11004",
+      "email": "narayan.tiwari@mahakalseva.example",
+      "experienceYears": 14,
+      "specializations": [
+        "Bhat Puja",
+        "Gauri Shankar Puja",
+        "Satyanarayan Katha",
+        "Ganesh Puja"
+      ],
+      "languages": [
+        "Hindi",
+        "English"
+      ],
+      "bio": "Known for explaining ritual meaning clearly in Hindi and English so younger generations and international devotees feel connected.",
+      "serviceAreas": [
+        "Ujjain Central",
+        "Live Video"
+      ],
+      "availableDays": [
+        "Mon",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "verified": true,
+      "active": true,
+      "completedCount": 215
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk-demo-2002",
+      "bookingRef": "MKS-DEMO-2002",
+      "userId": "usr-demo-user",
+      "pujaId": "puja-6",
+      "pujaSlug": "rudrabhishek",
+      "pujaName": "Rudrabhishek Puja",
+      "pujaImage": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "mode": "online",
+      "packageId": "standard",
+      "packageName": "Standard Puja",
+      "date": "2026-12-29",
+      "timeSlot": "06:30 AM",
+      "subtotalInr": 3500,
+      "discountInr": 0,
+      "totalInr": 3500,
+      "paymentOption": "full",
+      "amountPaidInr": 3500,
+      "paymentStatus": "paid",
+      "status": "Pandit Assigned",
+      "assignedPanditId": "pandit-1",
+      "assignedPanditName": "Acharya Devendra Shastri",
+      "meetingLink": "https://meet.example.com/mks-demo-2002",
+      "devotee": {
+        "firstName": "Demo",
+        "lastName": "Devotee",
+        "email": "user@pujaplatform.demo",
+        "mobile": "9999999999",
+        "gotra": "Kashyap",
+        "familyMembers": "Demo Devotee, Sunita Devi",
+        "city": "Ujjain",
+        "country": "India",
+        "participants": 2,
+        "preferredLanguage": "Hindi"
+      },
+      "statusHistory": [
+        {
+          "status": "Confirmed",
+          "note": "Payment received via verified sandbox UPI.",
+          "timestamp": "2026-12-25T06:21:05.464Z",
+          "actor": "System"
+        },
+        {
+          "status": "Pandit Assigned",
+          "note": "Assigned Acharya Devendra Shastri with live video call link.",
+          "timestamp": "2026-12-25T06:21:05.464Z",
+          "actor": "admin@pujaplatform.demo"
+        }
+      ],
+      "createdAt": "2026-12-25T06:21:05.464Z",
+      "updatedAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "bk-demo-2001",
+      "bookingRef": "MKS-DEMO-2001",
+      "userId": "usr-demo-user",
+      "pujaId": "puja-1",
+      "pujaSlug": "mangal-dosh-puja",
+      "pujaName": "Mangal Dosh Puja",
+      "pujaImage": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "mode": "online",
+      "packageId": "basic",
+      "packageName": "Basic Puja",
+      "date": "2027-01-01",
+      "timeSlot": "08:30 AM",
+      "subtotalInr": 3100,
+      "discountInr": 310,
+      "couponCode": "UJJAIN10",
+      "totalInr": 2790,
+      "paymentOption": "full",
+      "amountPaidInr": 2790,
+      "paymentStatus": "paid",
+      "status": "Confirmed",
+      "devotee": {
+        "firstName": "Demo",
+        "lastName": "Devotee",
+        "email": "user@pujaplatform.demo",
+        "mobile": "9999999999",
+        "gotra": "Kashyap",
+        "nakshatra": "Rohini",
+        "rashi": "Vrishabha",
+        "familyMembers": "Sunita Devi",
+        "city": "Ujjain",
+        "country": "India",
+        "participants": 2,
+        "preferredLanguage": "Hindi"
+      },
+      "statusHistory": [
+        {
+          "status": "Confirmed",
+          "note": "Demo booking confirmed and payment verified.",
+          "timestamp": "2026-12-25T06:21:05.464Z",
+          "actor": "System"
+        }
+      ],
+      "createdAt": "2026-12-25T06:21:05.464Z",
+      "updatedAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "bk-my2l441t-rvrlq",
+      "bookingRef": "MKS-2026-1005",
+      "userId": "usr-my2l42ik-ia7ci",
+      "pujaId": "puja-1",
+      "pujaSlug": "mangal-dosh-puja",
+      "pujaName": "Mangal Dosh Puja",
+      "pujaImage": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "mode": "online",
+      "packageId": "basic",
+      "packageName": "Basic Puja",
+      "date": "2026-12-26",
+      "timeSlot": "06:30 AM",
+      "devotee": {
+        "firstName": "Rajesh",
+        "lastName": "Verma",
+        "mobile": "9826089973",
+        "email": "ananya.423v@example.com",
+        "gotra": "Kashyap",
+        "nakshatra": "",
+        "rashi": "",
+        "dob": "",
+        "familyMembers": "",
+        "city": "Jaipur",
+        "country": "India",
+        "participants": 1,
+        "preferredLanguage": "Hindi",
+        "specialInstructions": ""
+      },
+      "subtotalInr": 3100,
+      "discountInr": 310,
+      "totalInr": 2790,
+      "amountPaidInr": 2790,
+      "couponCode": "UJJAIN10",
+      "paymentOption": "full",
+      "paymentStatus": "paid",
+      "status": "Pandit Assigned",
+      "statusHistory": [
+        {
+          "status": "Awaiting Payment",
+          "note": "Order created (order_my2l441u_8xh2v)",
+          "actor": "ananya.423v@example.com",
+          "timestamp": "2026-12-25T06:03:25.697Z"
+        },
+        {
+          "status": "Confirmed",
+          "note": "Full payment verified via UPI (pay_order_my2l441u_8xh2v)",
+          "actor": "System",
+          "timestamp": "2026-12-25T06:03:25.803Z"
+        },
+        {
+          "status": "Pandit Assigned",
+          "note": "Assigned to Acharya Devendra Shastri",
+          "actor": "admin@mahakalseva.test",
+          "timestamp": "2026-12-25T06:09:47.628Z"
+        }
+      ],
+      "createdAt": "2026-12-25T06:03:25.697Z",
+      "updatedAt": "2026-12-25T06:09:47.628Z",
+      "assignedPanditId": "pandit-1",
+      "assignedPanditName": "Acharya Devendra Shastri"
+    },
+    {
+      "id": "bk-101",
+      "bookingRef": "MKS-2026-1001",
+      "userId": "user-demo-1",
+      "pujaId": "puja-1",
+      "pujaSlug": "mangal-dosh-puja",
+      "pujaName": "Mangal Dosh Puja",
+      "pujaImage": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "mode": "offline",
+      "packageId": "standard",
+      "packageName": "Standard Puja",
+      "date": "2026-09-22",
+      "timeSlot": "08:30 AM",
+      "devotee": {
+        "firstName": "Raghav",
+        "lastName": "Sharma",
+        "mobile": "9826000101",
+        "email": "raghav.sharma@example.invalid",
+        "gotra": "Bharadwaj",
+        "familyMembers": "Priya Sharma",
+        "city": "Indore",
+        "country": "India",
+        "participants": 2,
+        "preferredLanguage": "Hindi"
+      },
+      "subtotalInr": 5100,
+      "discountInr": 510,
+      "totalInr": 4590,
+      "amountPaidInr": 4590,
+      "couponCode": "UJJAIN10",
+      "paymentOption": "full",
+      "paymentStatus": "paid",
+      "status": "Completed",
+      "assignedPanditId": "pandit-1",
+      "assignedPanditName": "Acharya Devendra Shastri",
+      "venueAddress": "Shastri Courtyard, Mangalnath Road, Ujjain",
+      "statusHistory": [
+        {
+          "status": "Confirmed",
+          "note": "Payment verified",
+          "actor": "System",
+          "timestamp": "2026-09-12T08:00:00.000Z"
+        },
+        {
+          "status": "Pandit Assigned",
+          "note": "Assigned to Acharya Devendra Shastri",
+          "actor": "Admin",
+          "timestamp": "2026-09-13T09:00:00.000Z"
+        },
+        {
+          "status": "Completed",
+          "note": "Puja completed with prasad",
+          "actor": "Admin",
+          "timestamp": "2026-09-22T11:30:00.000Z"
+        }
+      ],
+      "createdAt": "2026-09-12T08:00:00.000Z",
+      "updatedAt": "2026-09-22T11:30:00.000Z"
+    },
+    {
+      "id": "bk-102",
+      "bookingRef": "MKS-2026-1002",
+      "userId": "user-demo-2",
+      "pujaId": "puja-6",
+      "pujaSlug": "rudrabhishek",
+      "pujaName": "Rudrabhishek Puja",
+      "pujaImage": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "mode": "online",
+      "packageId": "standard",
+      "packageName": "Standard Puja",
+      "date": "2026-10-19",
+      "timeSlot": "06:30 AM",
+      "devotee": {
+        "firstName": "Meera",
+        "lastName": "Kulkarni",
+        "mobile": "9826000102",
+        "email": "meera.kulkarni@example.invalid",
+        "gotra": "Kashyap",
+        "familyMembers": "Amit Kulkarni",
+        "city": "Pune",
+        "country": "India",
+        "participants": 2,
+        "preferredLanguage": "Marathi"
+      },
+      "subtotalInr": 3500,
+      "discountInr": 0,
+      "totalInr": 3500,
+      "amountPaidInr": 3500,
+      "paymentOption": "full",
+      "paymentStatus": "paid",
+      "status": "Completed",
+      "assignedPanditId": "pandit-2",
+      "assignedPanditName": "Pandit Rajeev Joshi",
+      "meetingLink": "https://meet.example.com/mks-1002",
+      "statusHistory": [
+        {
+          "status": "Confirmed",
+          "note": "Payment verified",
+          "actor": "System",
+          "timestamp": "2026-10-08T10:00:00.000Z"
+        },
+        {
+          "status": "Pandit Assigned",
+          "note": "Assigned to Pandit Rajeev Joshi",
+          "actor": "Admin",
+          "timestamp": "2026-10-10T10:00:00.000Z"
+        },
+        {
+          "status": "Completed",
+          "note": "Online Abhishek completed",
+          "actor": "Admin",
+          "timestamp": "2026-10-19T08:45:00.000Z"
+        }
+      ],
+      "createdAt": "2026-10-08T10:00:00.000Z",
+      "updatedAt": "2026-10-19T08:45:00.000Z"
+    },
+    {
+      "id": "bk-103",
+      "bookingRef": "MKS-2026-1003",
+      "userId": "user-demo-3",
+      "pujaId": "puja-2",
+      "pujaSlug": "kaal-sarp-dosh-puja",
+      "pujaName": "Kaal Sarp Dosh Puja",
+      "pujaImage": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "mode": "online",
+      "packageId": "premium",
+      "packageName": "Premium Puja",
+      "date": "2026-11-28",
+      "timeSlot": "08:30 AM",
+      "devotee": {
+        "firstName": "Siddharth",
+        "lastName": "Patel",
+        "mobile": "9826000103",
+        "email": "siddharth.patel@example.invalid",
+        "gotra": "Vasishtha",
+        "familyMembers": "Ananya Patel, Ramesh Patel",
+        "city": "London",
+        "country": "United Kingdom",
+        "participants": 3,
+        "preferredLanguage": "English"
+      },
+      "subtotalInr": 10500,
+      "discountInr": 1575,
+      "totalInr": 8925,
+      "amountPaidInr": 8925,
+      "couponCode": "ONLINE15",
+      "paymentOption": "full",
+      "paymentStatus": "paid",
+      "status": "Scheduled",
+      "assignedPanditId": "pandit-1",
+      "assignedPanditName": "Acharya Devendra Shastri",
+      "meetingLink": "https://meet.example.com/mks-1003",
+      "statusHistory": [
+        {
+          "status": "Confirmed",
+          "note": "Payment verified",
+          "actor": "System",
+          "timestamp": "2026-11-15T12:00:00.000Z"
+        },
+        {
+          "status": "Pandit Assigned",
+          "note": "Assigned to Acharya Devendra Shastri",
+          "actor": "Admin",
+          "timestamp": "2026-11-16T09:00:00.000Z"
+        },
+        {
+          "status": "Scheduled",
+          "note": "Live call link shared",
+          "actor": "Admin",
+          "timestamp": "2026-11-20T15:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-15T12:00:00.000Z",
+      "updatedAt": "2026-11-20T15:00:00.000Z"
+    },
+    {
+      "id": "bk-104",
+      "bookingRef": "MKS-2026-1004",
+      "userId": "user-demo-1",
+      "pujaId": "puja-3",
+      "pujaSlug": "pitra-dosh-puja",
+      "pujaName": "Pitra Dosh Puja",
+      "pujaImage": "/src/assets/images/puja_pitra_ghat_1798178021324.jpg",
+      "mode": "offline",
+      "packageId": "basic",
+      "packageName": "Basic Puja",
+      "date": "2026-12-28",
+      "timeSlot": "06:30 AM",
+      "devotee": {
+        "firstName": "Raghav",
+        "lastName": "Sharma",
+        "mobile": "9826000101",
+        "email": "raghav.sharma@example.invalid",
+        "gotra": "Bharadwaj",
+        "familyMembers": "Mohan Sharma",
+        "city": "Indore",
+        "country": "India",
+        "participants": 2,
+        "preferredLanguage": "Hindi"
+      },
+      "subtotalInr": 3600,
+      "discountInr": 0,
+      "totalInr": 3600,
+      "amountPaidInr": 1080,
+      "paymentOption": "advance",
+      "paymentStatus": "paid",
+      "status": "Confirmed",
+      "statusHistory": [
+        {
+          "status": "Confirmed",
+          "note": "30% advance verified",
+          "actor": "System",
+          "timestamp": "2026-12-18T11:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-18T11:00:00.000Z",
+      "updatedAt": "2026-12-18T11:00:00.000Z"
+    },
+    {
+      "id": "bk-demo-2003",
+      "bookingRef": "MKS-DEMO-2003",
+      "userId": "usr-demo-user",
+      "pujaId": "puja-2",
+      "pujaSlug": "kaal-sarp-dosh-puja",
+      "pujaName": "Kaal Sarp Dosh Puja",
+      "pujaImage": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "mode": "offline",
+      "packageId": "basic",
+      "packageName": "Basic Puja",
+      "date": "2026-12-13",
+      "timeSlot": "10:30 AM",
+      "subtotalInr": 4100,
+      "discountInr": 0,
+      "totalInr": 4100,
+      "paymentOption": "full",
+      "amountPaidInr": 4100,
+      "paymentStatus": "paid",
+      "status": "Completed",
+      "assignedPanditId": "pandit-2",
+      "assignedPanditName": "Pandit Rajeev Joshi",
+      "devotee": {
+        "firstName": "Demo",
+        "lastName": "Devotee",
+        "email": "user@pujaplatform.demo",
+        "mobile": "9999999999",
+        "gotra": "Kashyap",
+        "familyMembers": "Demo Devotee, Sunita Devi",
+        "city": "Indore",
+        "country": "India",
+        "participants": 3,
+        "preferredLanguage": "Hindi"
+      },
+      "statusHistory": [
+        {
+          "status": "Confirmed",
+          "note": "Booking confirmed for in-person Ujjain puja.",
+          "timestamp": "2026-12-25T06:21:05.464Z",
+          "actor": "System"
+        },
+        {
+          "status": "Pandit Assigned",
+          "note": "Assigned Pandit Rajeev Joshi.",
+          "timestamp": "2026-12-25T06:21:05.464Z",
+          "actor": "admin@pujaplatform.demo"
+        },
+        {
+          "status": "Completed",
+          "note": "Puja completed and Sankalp concluded.",
+          "timestamp": "2026-12-25T06:21:05.464Z",
+          "actor": "admin@pujaplatform.demo"
+        }
+      ],
+      "createdAt": "2026-12-25T06:21:05.464Z",
+      "updatedAt": "2026-12-25T06:21:05.464Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-demo-2002",
+      "paymentRef": "PAY-DEMO-2002",
+      "orderId": "order_demo_2002",
+      "bookingId": "bk-demo-2002",
+      "bookingRef": "MKS-DEMO-2002",
+      "userId": "usr-demo-user",
+      "amountInr": 3500,
+      "method": "Card",
+      "gateway": "sandbox",
+      "transactionId": "pay_demo_verified_2002",
+      "status": "paid",
+      "verifiedAt": "2026-12-25T06:21:05.464Z",
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "pay-demo-2001",
+      "paymentRef": "PAY-DEMO-2001",
+      "orderId": "order_demo_2001",
+      "bookingId": "bk-demo-2001",
+      "bookingRef": "MKS-DEMO-2001",
+      "userId": "usr-demo-user",
+      "amountInr": 2790,
+      "method": "UPI",
+      "gateway": "sandbox",
+      "transactionId": "pay_demo_verified_2001",
+      "status": "paid",
+      "verifiedAt": "2026-12-25T06:21:05.464Z",
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "pay-my2l441u-9xtui",
+      "paymentRef": "PAY-MKS-2026-1005",
+      "orderId": "order_my2l441u_8xh2v",
+      "bookingId": "bk-my2l441t-rvrlq",
+      "bookingRef": "MKS-2026-1005",
+      "userId": "usr-my2l42ik-ia7ci",
+      "amountInr": 2790,
+      "method": "UPI",
+      "gateway": "sandbox",
+      "status": "paid",
+      "createdAt": "2026-12-25T06:03:25.697Z",
+      "transactionId": "pay_order_my2l441u_8xh2v",
+      "verifiedAt": "2026-12-25T06:03:25.803Z"
+    },
+    {
+      "id": "pay-101",
+      "paymentRef": "PAY-MKS-1001",
+      "orderId": "order_seed_1001",
+      "bookingId": "bk-101",
+      "bookingRef": "MKS-2026-1001",
+      "userId": "user-demo-1",
+      "amountInr": 4590,
+      "method": "UPI",
+      "gateway": "sandbox",
+      "transactionId": "txn_seed_1001",
+      "status": "paid",
+      "verifiedAt": "2026-09-12T08:00:00.000Z",
+      "createdAt": "2026-09-12T08:00:00.000Z"
+    },
+    {
+      "id": "pay-102",
+      "paymentRef": "PAY-MKS-1002",
+      "orderId": "order_seed_1002",
+      "bookingId": "bk-102",
+      "bookingRef": "MKS-2026-1002",
+      "userId": "user-demo-2",
+      "amountInr": 3500,
+      "method": "Card",
+      "gateway": "sandbox",
+      "transactionId": "txn_seed_1002",
+      "status": "paid",
+      "verifiedAt": "2026-10-08T10:00:00.000Z",
+      "createdAt": "2026-10-08T10:00:00.000Z"
+    },
+    {
+      "id": "pay-103",
+      "paymentRef": "PAY-MKS-1003",
+      "orderId": "order_seed_1003",
+      "bookingId": "bk-103",
+      "bookingRef": "MKS-2026-1003",
+      "userId": "user-demo-3",
+      "amountInr": 8925,
+      "method": "International Card",
+      "gateway": "sandbox",
+      "transactionId": "txn_seed_1003",
+      "status": "paid",
+      "verifiedAt": "2026-11-15T12:00:00.000Z",
+      "createdAt": "2026-11-15T12:00:00.000Z"
+    },
+    {
+      "id": "pay-104",
+      "paymentRef": "PAY-MKS-1004",
+      "orderId": "order_seed_1004",
+      "bookingId": "bk-104",
+      "bookingRef": "MKS-2026-1004",
+      "userId": "user-demo-1",
+      "amountInr": 1080,
+      "method": "UPI",
+      "gateway": "sandbox",
+      "transactionId": "txn_seed_1004",
+      "status": "paid",
+      "verifiedAt": "2026-12-18T11:00:00.000Z",
+      "createdAt": "2026-12-18T11:00:00.000Z"
+    },
+    {
+      "id": "pay-demo-2003",
+      "paymentRef": "PAY-DEMO-2003",
+      "orderId": "order_demo_2003",
+      "bookingId": "bk-demo-2003",
+      "bookingRef": "MKS-DEMO-2003",
+      "userId": "usr-demo-user",
+      "amountInr": 4100,
+      "method": "Netbanking",
+      "gateway": "sandbox",
+      "transactionId": "pay_demo_verified_2003",
+      "status": "paid",
+      "verifiedAt": "2026-12-25T06:21:05.464Z",
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    }
+  ],
+  "festivals": [
+    {
+      "id": "fest-1",
+      "title": "Pausha Putrada Ekadashi",
+      "date": "2027-01-18",
+      "tithi": "Shukla Paksha Ekadashi",
+      "muhuratWindow": "07:12 AM – 10:05 AM IST",
+      "description": "Auspicious day for Lord Vishnu worship, Satyanarayan Katha, and family harmony prayers.",
+      "recommendedPujaSlugs": [
+        "satyanarayan-katha",
+        "lakshmi-puja"
+      ],
+      "bookingOpen": true,
+      "category": "Ekadashi",
+      "verified": true
+    },
+    {
+      "id": "fest-2",
+      "title": "Makar Sankranti",
+      "date": "2027-01-14",
+      "tithi": "Uttarayan Punya Kaal",
+      "muhuratWindow": "07:15 AM – 05:45 PM IST",
+      "description": "Sacred solar transition observed with Shipra River snan, til-daan, and ancestral tarpan at Ram Ghat.",
+      "recommendedPujaSlugs": [
+        "ram-ghat-tarpan",
+        "pitra-dosh-puja",
+        "navgrah-shanti-puja"
+      ],
+      "bookingOpen": true,
+      "category": "Festival",
+      "verified": true
+    },
+    {
+      "id": "fest-3",
+      "title": "Mauni Amavasya",
+      "date": "2027-02-06",
+      "tithi": "Magha Krishna Amavasya",
+      "muhuratWindow": "06:40 AM – 11:30 AM IST",
+      "description": "Traditionally regarded as deeply meaningful for Pitra Dosh Puja, Tripindi Shraddha, and riverside remembrance.",
+      "recommendedPujaSlugs": [
+        "pitra-dosh-puja",
+        "tripindi-shraddha",
+        "narayan-bali-puja"
+      ],
+      "bookingOpen": true,
+      "category": "Amavasya",
+      "verified": true
+    },
+    {
+      "id": "fest-4",
+      "title": "Vasant Panchami",
+      "date": "2027-02-11",
+      "tithi": "Magha Shukla Panchami",
+      "muhuratWindow": "07:05 AM – 12:35 PM IST",
+      "description": "Auspicious abujh muhurat for Ganesh Puja, Brihaspati prayers, marriage blessings, and new beginnings.",
+      "recommendedPujaSlugs": [
+        "ganesh-puja",
+        "brihaspati-grah-shanti",
+        "vivah-badha-nivaran-puja"
+      ],
+      "bookingOpen": true,
+      "category": "Muhurat",
+      "verified": true
+    },
+    {
+      "id": "fest-5",
+      "title": "Maha Shivratri",
+      "date": "2027-03-06",
+      "tithi": "Phalguna Krishna Chaturdashi",
+      "muhuratWindow": "All four Nishita & Prahara slots",
+      "description": "Most sacred night dedicated to Lord Shiva — early booking strongly recommended for Rudrabhishek and Mahamrityunjaya Jaap.",
+      "recommendedPujaSlugs": [
+        "rudrabhishek",
+        "mahamrityunjaya-jaap",
+        "kaal-sarp-dosh-puja"
+      ],
+      "bookingOpen": true,
+      "category": "Festival",
+      "verified": true
+    },
+    {
+      "id": "fest-6",
+      "title": "Mangalwar Bhat Puja Muhurat",
+      "date": "2027-01-12",
+      "tithi": "Shukla Paksha Tuesday",
+      "muhuratWindow": "06:30 AM – 11:00 AM IST",
+      "description": "Weekly Tuesday morning muhurat preferred by families arranging Mangal Dosh and Bhat Puja.",
+      "recommendedPujaSlugs": [
+        "mangal-dosh-puja",
+        "bhat-puja"
+      ],
+      "bookingOpen": true,
+      "category": "Muhurat",
+      "verified": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Shipra River Twilight Lamps",
+      "category": "Temple Photos",
+      "mediaType": "photo",
+      "url": "/src/assets/images/hero_ujjain_mahakal_1798178019976.jpg",
+      "caption": "Evening lamps glowing along the ancient sandstone ghats of Ujjain.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "id": "gal-2",
+      "title": "Sacred Vedic Havan & Kalash",
+      "category": "Ritual Photos",
+      "mediaType": "photo",
+      "url": "/src/assets/images/puja_mangal_havan_1798178019814.jpg",
+      "caption": "Copper havan kund with marigold garlands and fresh kalash setup for Mangal Dosh Puja.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "id": "gal-3",
+      "title": "Morning Rudrabhishek",
+      "category": "Puja Photos",
+      "mediaType": "photo",
+      "url": "/src/assets/images/puja_rudrabhishek_1798178020066.jpg",
+      "caption": "Gentle water abhishek adorned with bel patra and jasmine blossoms.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "id": "gal-4",
+      "title": "Dawn Tarpan at Ram Ghat",
+      "category": "Ritual Photos",
+      "mediaType": "photo",
+      "url": "/src/assets/images/puja_pitra_ghat_1798178021324.jpg",
+      "caption": "Quiet ancestral remembrance on the misty morning steps of the Shipra River.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "id": "gal-5",
+      "title": "Acharya in Sankalp Preparation",
+      "category": "Pandit Photos",
+      "mediaType": "photo",
+      "url": "/src/assets/images/puja_live_online_1798178020864.jpg",
+      "caption": "Senior Vedic scholar seated before the brass altar ready for online and offline Sankalp.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    },
+    {
+      "id": "gal-6",
+      "title": "Evening Ram Ghat Aarti",
+      "category": "Event Photos",
+      "mediaType": "photo",
+      "url": "/src/assets/images/ujjain_ram_ghat_aarti_1798178023481.jpg",
+      "caption": "Tiered brass oil lamps illuminating the Shipra River during evening prayers.",
+      "createdAt": "2026-12-25T06:02:10.622Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Prashant & Neha Joshi",
+      "city": "Bengaluru",
+      "pujaName": "Mangal Dosh Puja",
+      "rating": 5,
+      "comment": "We joined online from Bengaluru and appreciated how calmly the pandit explained every step of the Sankalp before proceeding with the havan. The status tracking kept our whole family informed.",
+      "approved": true,
+      "createdAt": "2026-10-14T09:00:00.000Z"
+    },
+    {
+      "id": "test-2",
+      "name": "Dr. Kavita Deshmukh",
+      "city": "Mumbai",
+      "pujaName": "Pitra Dosh Puja",
+      "rating": 5,
+      "comment": "Arranging ancestral rites for my parents at Ram Ghat felt peaceful and unhurried. Acharya Mahesh guided us with dignity and clear timing.",
+      "approved": true,
+      "createdAt": "2026-11-01T14:20:00.000Z"
+    },
+    {
+      "id": "test-3",
+      "name": "Arjun & Ritu Malhotra",
+      "city": "Toronto, Canada",
+      "pujaName": "Rudrabhishek Puja",
+      "rating": 5,
+      "comment": "Being abroad, we could rarely attend Ujjain rituals in person. The live video call link and clear IST scheduling made participating together with my parents effortless.",
+      "approved": true,
+      "createdAt": "2026-11-21T18:00:00.000Z"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "category": "Booking",
+      "question": "How does online puja participation work?",
+      "answer": "Once your booking is confirmed, our team assigns an experienced pandit and shares a live video call link on your dashboard. During your chosen Asia/Kolkata slot, the pandit performs the Sankalp using your name, Gotra, and family details."
+    },
+    {
+      "id": "faq-2",
+      "category": "Affiliation",
+      "question": "Are you affiliated with Shri Mahakaleshwar Temple Administration?",
+      "answer": "No. Mahakal Seva is an independent private platform coordinating experienced Vedic pandits for private pujas in Ujjain. We do not sell or guarantee official Bhasma Aarti or VIP darshan tickets."
+    },
+    {
+      "id": "faq-3",
+      "category": "Samagri",
+      "question": "Do we need to bring puja samagri for offline bookings?",
+      "answer": "No. Essential samagri, fresh flowers, kalash, and havan materials are arranged by our team according to the package you select."
+    },
+    {
+      "id": "faq-4",
+      "category": "Tracking",
+      "question": "How can I track my booking after payment?",
+      "answer": "Log in to your User Dashboard to follow live updates from Confirmed → Pandit Assigned → Scheduled → In Progress → Completed, along with invoice downloads and meeting links."
+    },
+    {
+      "id": "faq-5",
+      "category": "Family",
+      "question": "Can I save family members’ Gotra and details for repeat bookings?",
+      "answer": "Yes. Inside your User Dashboard, save multiple Family Devotee Profiles once and auto-fill them whenever you book another puja."
+    },
+    {
+      "id": "faq-6",
+      "category": "Rescheduling",
+      "question": "Can I cancel or reschedule a booking?",
+      "answer": "Yes. You may submit a reschedule or cancellation request directly from your booking detail view up to 48 hours before the scheduled slot."
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-1",
+      "code": "UJJAIN10",
+      "type": "percent",
+      "value": 10,
+      "minBookingInr": 2000,
+      "maxDiscountInr": 1500,
+      "modeRestriction": "all",
+      "expiresAt": "2027-12-31",
+      "usageLimit": 500,
+      "usedCount": 2,
+      "active": true
+    },
+    {
+      "id": "cpn-2",
+      "code": "ONLINE15",
+      "type": "percent",
+      "value": 15,
+      "minBookingInr": 3000,
+      "maxDiscountInr": 2000,
+      "modeRestriction": "online",
+      "expiresAt": "2027-12-31",
+      "usageLimit": 300,
+      "usedCount": 1,
+      "active": true
+    },
+    {
+      "id": "cpn-3",
+      "code": "SANKALP500",
+      "type": "fixed",
+      "value": 500,
+      "minBookingInr": 4000,
+      "maxDiscountInr": 500,
+      "modeRestriction": "all",
+      "expiresAt": "2027-12-31",
+      "usageLimit": 200,
+      "usedCount": 0,
+      "active": true
+    }
+  ],
+  "contacts": [],
+  "supportTickets": [],
+  "notifications": [
+    {
+      "id": "ntf-my2lcar0-oivpf",
+      "userId": "usr-my2l42ik-ia7ci",
+      "title": "Pandit Assigned: MKS-2026-1005",
+      "body": "Acharya Devendra Shastri will conduct your Mangal Dosh Puja.",
+      "link": "/user/dashboard",
+      "read": false,
+      "createdAt": "2026-12-25T06:09:47.628Z"
+    },
+    {
+      "id": "ntf-my2lbpm3-km5e9",
+      "userId": "usr-my2lbpja-4acpg",
+      "title": "Welcome to Mahakal Seva",
+      "body": "Your devotee account is ready. You can save family profiles and book online or offline pujas in Ujjain.",
+      "link": "/user/dashboard",
+      "read": false,
+      "createdAt": "2026-12-25T06:09:20.235Z"
+    },
+    {
+      "id": "ntf-my2l444s-bt06h",
+      "userId": "usr-my2l42ik-ia7ci",
+      "title": "Booking Confirmed: MKS-2026-1005",
+      "body": "Mangal Dosh Puja (online) scheduled for 2026-12-26 at 06:30 AM IST.",
+      "link": "/user/dashboard",
+      "read": false,
+      "createdAt": "2026-12-25T06:03:25.804Z"
+    },
+    {
+      "id": "ntf-my2l42k9-a2vc9",
+      "userId": "usr-my2l42ik-ia7ci",
+      "title": "Welcome to Mahakal Seva",
+      "body": "Your devotee account is ready. You can save family profiles and book online or offline pujas in Ujjain.",
+      "link": "/user/dashboard",
+      "read": false,
+      "createdAt": "2026-12-25T06:03:23.769Z"
+    },
+    {
+      "id": "ntf-demo-u1",
+      "userId": "usr-demo-user",
+      "title": "Pandit Assigned — MKS-DEMO-2002",
+      "body": "Acharya Devendra Shastri has been assigned to your online Rudrabhishek Puja. Live video link is ready inside your portal.",
+      "link": "/user/dashboard",
+      "read": false,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "ntf-demo-u2",
+      "userId": "usr-demo-user",
+      "title": "Booking Confirmed — MKS-DEMO-2001",
+      "body": "Your Mangal Dosh Puja (Online) booking is confirmed with coupon UJJAIN10 applied.",
+      "link": "/user/dashboard",
+      "read": false,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "ntf-demo-u3",
+      "userId": "usr-demo-user",
+      "title": "Welcome to Mahakal Seva",
+      "body": "Explore your saved family Gotra profiles, booking receipts, and live status timeline.",
+      "link": "/user/dashboard",
+      "read": true,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "ntf-demo-a1",
+      "userId": "usr-demo-admin",
+      "title": "Demo Admin Workspace Ready",
+      "body": "Review sample bookings (MKS-DEMO-2001 to 2003), assign pandits, update statuses, and explore live analytics.",
+      "link": "/admin/dashboard",
+      "read": false,
+      "createdAt": "2026-12-25T06:21:05.464Z"
+    }
+  ],
+  "newsletter": [],
+  "auditLogs": [
+    {
+      "id": "log-demo-1798179665648",
+      "actor": "System",
+      "action": "DEMO_SEED_INIT",
+      "target": "Auth",
+      "detail": "Development demo accounts (bcrypt hashed) and sample bookings initialized.",
+      "timestamp": "2026-12-25T06:21:05.464Z"
+    },
+    {
+      "id": "log-my2lcar0-19yvk",
+      "actor": "admin@mahakalseva.test",
+      "action": "ASSIGN_PANDIT",
+      "target": "MKS-2026-1005",
+      "detail": "Acharya Devendra Shastri",
+      "timestamp": "2026-12-25T06:09:47.628Z"
+    },
+    {
+      "id": "log-my2lc766-9s4tp",
+      "actor": "admin@mahakalseva.test",
+      "action": "ADMIN_SETUP",
+      "target": "Auth",
+      "detail": "Initial administrator credentials configured",
+      "timestamp": "2026-12-25T06:09:42.990Z"
+    },
+    {
+      "id": "log-my2l444s-8jd0i",
+      "actor": "ananya.423v@example.com",
+      "action": "PAYMENT_VERIFIED",
+      "target": "MKS-2026-1005",
+      "detail": "₹2790 via UPI",
+      "timestamp": "2026-12-25T06:03:25.804Z"
+    },
+    {
+      "id": "log-1",
+      "actor": "System",
+      "action": "SEED_INIT",
+      "target": "Database",
+      "detail": "Initial Ujjain puja catalog, pandits, festivals, and FAQs initialized.",
+      "timestamp": "2026-12-25T06:02:10.622Z"
+    }
+  ],
+  "settings": {
+    "siteName": "Mahakal Seva",
+    "tagline": "Authentic Vedic Puja Arrangements in Ujjain",
+    "heroTitle": "Book Authentic Hindu Pujas in Ujjain",
+    "heroSubtitle": "Connect with experienced Vedic pandits for live online video Sankalp from anywhere in the world, or in-person rituals along the sacred Shipra River.",
+    "aboutMission": "To make traditional Ujjain Vedic rituals transparent, respectful, and accessible to families worldwide with honest pricing and live booking tracking.",
+    "aboutVision": "A trusted spiritual platform rooted in authentic Shastric practice, clear communication, and zero misleading claims.",
+    "aboutPhilosophy": "Every ritual is performed patiently with pure samagri, proper Sankalp recitation, and respectful attention to each family’s tradition.",
+    "phone": "+91 734 255 0108",
+    "whatsapp": "+91 98260 55108",
+    "email": "seva@mahakalseva.example",
+    "address": "24 Ram Ghat Road, Near Harsiddhi Crossing, Ujjain, Madhya Pradesh 456006",
+    "serviceHours": "Daily, 6:00 AM – 8:30 PM IST (Asia/Kolkata)",
+    "advancePercent": 30,
+    "cancellationHours": 48,
+    "maintenanceMode": false,
+    "disclaimer": "Mahakal Seva is an independent private platform coordinating Vedic pandits for personal pujas in Ujjain. We are not officially affiliated with Shri Mahakaleshwar Temple Management Committee and do not guarantee darshan or Bhasma Aarti tickets."
+  }
+}
